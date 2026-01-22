@@ -1,0 +1,294 @@
+/* --- إعدادات الألوان والمتغيرات المتطورة --- */
+:root {
+    --primary-glow: #3b82f6;
+    --secondary-glow: #8b5cf6;
+    --success: #10b981;
+    
+    /* الوضع الفاتح */
+    --bg-body: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --header-gradient: linear-gradient(135deg, #3b82f6, #8b5cf6);
+}
+
+[data-theme="dark"] {
+    --bg-body: #020617;
+    --card-bg: #1e293b;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border-color: #334155;
+}
+
+* {
+    box-sizing: border-box;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- تنسيق الهيدر المطور --- */
+.main-header {
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--card-bg);
+    border-radius: 0 0 40px 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+    border: 1px solid var(--border-color);
+}
+
+.logo h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin: 10px 0;
+    background: var(--header-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+}
+
+/* --- شريط الإحصائيات (الذي ظهر في صورتك) --- */
+.stats-bar {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.stat-item {
+    background: var(--bg-body);
+    padding: 10px 25px;
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+}
+
+.stat-value { font-weight: bold; color: var(--primary-glow); }
+
+/* --- شبكة الأقسام (توزيع البطاقات) --- */
+#main-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.section-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 35px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.section-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-glow);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* أيقونة البرمجة داخل البطاقة */
+.code-icon {
+    font-size: 2.5rem;
+    color: var(--primary-glow);
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* --- صندوق التعليمات --- */
+.info-box {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 15px;
+    border-right: 5px solid var(--primary-glow);
+    margin: 20px 0 40px;
+    font-size: 1.1rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+/* --- الأزرار --- */
+.start-btn, .back-btn {
+    background: var(--header-gradient);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+/* --- تصميم زر إظهار/إخفاء الإجابة --- */
+.show-ans-btn {
+    background: linear-gradient(135deg, var(--primary-glow), var(--secondary-glow));
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+/* تأثير عند تمرير الماوس */
+.show-ans-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+    filter: brightness(1.1);
+}
+
+/* تأثير عند الضغط */
+.show-ans-btn:active {
+    transform: scale(0.96);
+}
+
+/* تنسيق خاص عندما يكون الزر في حالة "إخفاء" (اختياري) */
+.show-ans-btn.active {
+    background: #475569; /* لون رمادي هادئ عند فتح الحل */
+    box-shadow: none;
+}
+
+/* أيقونة داخل الزر */
+.show-ans-btn i {
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+/* تدوير الأيقونة عند الفتح */
+.show-ans-btn.active i {
+    transform: rotate(180deg);
+}   
+
+.start-btn:hover {
+    opacity: 0.9;
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+}
+/* --- تعديل صندوق عرض الإجابة (الكود) --- */
+.answer-wrapper {
+    background-color: #0d1117 !important; /* لون خلفية GitHub الداكن */
+    border-radius: 12px;
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #30363d;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+    
+    /* منع الوراثة من RTL لضمان كتابة الكود من اليسار لليمين */
+    direction: ltr !important; 
+    text-align: left !important;
+    position: relative;
+}
+
+/* تنسيق النص داخل الكود */
+.answer-wrapper pre {
+    margin: 0;
+    overflow-x: auto; /* إضافة شريط تمرير إذا كان الكود طويلاً */
+}
+
+.answer-wrapper code {
+    font-family: 'Fira Code', 'Consolas', monospace !important;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #e6edf3 !important; /* لون نص فاتح ومريح */
+    white-space: pre; /* المحافظة على المسافات والأسطر في لغة C */
+    display: block;
+}
+
+/* تنسيق زر "نسخ الكود" ليكون في زاوية الصندوق */
+.copy-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.copy-btn:hover {
+    background: var(--primary-glow);
+    border-color: transparent;
+}
+
+/* تحسين زر "إظهار/إخفاء الحل" ليتناسب مع التصميم */
+.show-ans-btn {
+    margin-top: 15px;
+    font-family: 'Tajawal', sans-serif;
+    transition: 0.3s transform;
+}
+
+.show-ans-btn:active {
+    transform: scale(0.95);
+}
+/* --- زر التبديل العائم --- */
+.theme-switch {
+    position: fixed;
+    bottom: 30px; /* غيّرته للأسفل لسهولة الوصول */
+    left: 30px;
+    width: 55px;
+    height: 55px;
+    background: var(--primary-glow);
+    color: white;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    z-index: 2000;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* تحسين شكل الأسئلة في الصفحات الداخلية */
+.questions-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.question-card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 25px;
+    border: 1px solid var(--border-color);
+}
+
+/* استجابة الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .logo h1 { font-size: 2rem; }
+    .stats-bar { flex-direction: column; gap: 10px; }
+    #main-content { grid-template-columns: 1fr; }
+}

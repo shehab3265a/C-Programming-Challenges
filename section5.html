@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>القسم الأول: أساسيات لغة C</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <button class="theme-switch" onclick="toggleTheme()" title="تبديل الوضع الليلي">
+        <i id="theme-icon" class="fas fa-moon"></i>
+    </button>
+
+    <div class="container">
+        <header class="main-header animate__animated animate__fadeIn">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <a href="index.html" class="back-btn">
+                    <i class="fas fa-arrow-right"></i> العودة للرئيسية
+                </a>
+                <div class="logo">
+                    <h1>Arrays</h1>
+                </div>
+            </div>
+            <p class="tagline">
+                التحديات من 1 إلى 15: أنواع البيانات، العمليات الحسابية، والمدخلات
+            </p>
+        </header>
+
+        <section class="info-box animate__animated animate__fadeInUp">
+            <p>
+                💡 <strong>ملاحظة:</strong> جميع الحلول في هذا القسم هي برامج كاملة
+                جاهزة للنسخ والتشغيل مباشرة على أي مترجم (Compiler).
+            </p>
+        </section>
+
+        <main id="section-content" class="questions-grid">
+            <div class="loading-state" style="text-align: center; padding: 50px">
+                <p>جاري تحميل التحديات...</p>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <p>منصة احتراف لغة C &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        window.onload = () => {
+            // التحقق من تفعيل الوضع الليلي المحفوظ
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                document.getElementById('theme-icon').className = 'fas fa-sun';
+            }
+
+            // تحميل محتوى القسم الأول
+            if (typeof renderSection === "function") {
+                renderSection(4);
+            } else {
+                console.error("وظيفة renderSection غير معرفة في script.js");
+            }
+        };
+    </script>
+</body>
+</html>
