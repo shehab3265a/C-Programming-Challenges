@@ -1,20 +1,28 @@
-/* --- إعدادات الألوان والمتغيرات المتطورة --- */
+/* --- المتغيرات والألوان --- */
 :root {
-    --primary-glow: #3b82f6;
-    --secondary-glow: #8b5cf6;
-    --success: #10b981;
-    
+    --primary-glow: #2563eb;
+    --primary-hover: #1d4ed8;
+    --secondary-glow: #4f46e5;
+    --success: #059669;
+    --warning: #d97706;
+    --danger: #dc2626;
+
     /* الوضع الفاتح */
     --bg-body: #f8fafc;
+    --surface-subtle: #f1f5f9;
     --card-bg: #ffffff;
     --text-main: #0f172a;
-    --text-muted: #64748b;
+    --text-muted: #475569;
     --border-color: #e2e8f0;
-    --header-gradient: linear-gradient(135deg, #3b82f6, #8b5cf6);
+    --code-bg: #0d1117;
+    --code-text: #e6edf3;
 }
 
 [data-theme="dark"] {
-    --bg-body: #020617;
+    --primary-glow: #3b82f6;
+    --primary-hover: #60a5fa;
+    --bg-body: #0b1120;
+    --surface-subtle: #111827;
     --card-bg: #1e293b;
     --text-main: #f1f5f9;
     --text-muted: #94a3b8;
@@ -23,7 +31,6 @@
 
 * {
     box-sizing: border-box;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 body {
@@ -33,262 +40,1099 @@ body {
     margin: 0;
     padding: 0;
     direction: rtl;
-    line-height: 1.6;
+    line-height: 1.65;
+    position: relative;
+    overflow-x: hidden;
+    transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+#code-ambient-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.topbar,
 .container {
-    max-width: 1100px;
+    position: relative;
+    z-index: 1;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+/* --- الشريط العلوي (Top Bar Contract: 3 Zones) --- */
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.topbar-inner {
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
 }
 
-/* --- تنسيق الهيدر المطور --- */
-.main-header {
-    text-align: center;
-    padding: 60px 20px;
-    background: var(--card-bg);
-    border-radius: 0 0 40px 40px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-    margin-bottom: 40px;
-    border: 1px solid var(--border-color);
-}
-
-.logo h1 {
-    font-size: 2.8rem;
+.brand-wordmark {
+    font-size: 1.2rem;
     font-weight: 800;
-    margin: 10px 0;
-    background: var(--header-gradient);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--text-main);
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.topbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.topbar-nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 4px 0;
+    border-bottom: 2px solid transparent;
+    transition: color 0.16s ease, border-color 0.16s ease;
+}
+
+.topbar-nav a:hover {
+    color: var(--text-main);
+    border-bottom-color: var(--primary-glow);
+}
+
+.primary-action-btn,
+.start-btn,
+.back-btn {
+    background-color: var(--primary-glow);
+    color: #ffffff;
+    border: 1px solid transparent;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-height: 42px;
+    transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.primary-action-btn:hover,
+.start-btn:hover,
+.back-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.primary-action-btn:active,
+.start-btn:active,
+.back-btn:active {
+    transform: scale(0.98);
+}
+
+.primary-action-btn:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.secondary-action-btn {
+    background-color: var(--surface-subtle);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    min-height: 42px;
+    text-decoration: none;
+    transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.secondary-action-btn:hover {
+    border-color: var(--primary-glow);
+}
+
+/* --- الحاوية الرئيسية --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 20px 64px;
+}
+
+/* --- منطقة البداية (Hero) --- */
+.hero-panel {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    padding: 36px 32px;
+    margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.hero-copy h1 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.25;
+    margin: 0 0 12px;
+    text-wrap: balance;
+    color: var(--text-main);
 }
 
 .tagline {
-    font-size: 1.2rem;
+    font-size: 1.05rem;
     color: var(--text-muted);
+    margin: 0 0 18px;
 }
 
-/* --- شريط الإحصائيات (الذي ظهر في صورتك) --- */
-.stats-bar {
+.hero-code-ticker {
+    direction: ltr;
+    text-align: left;
+    background: #1e1e1e;
+    border: 1px solid #303033;
+    border-radius: 10px;
+    padding: 10px 14px;
     display: flex;
-    justify-content: center;
-    gap: 30px;
-    margin-top: 25px;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.86rem;
+    color: #d4d4d4;
+    overflow: hidden;
+}
+
+.hero-code-lang {
+    color: #569cd6;
+    font-weight: 700;
+    flex-shrink: 0;
+    min-width: 44px;
+}
+
+.hero-code-line {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 1;
+}
+
+.ide-caret {
+    display: inline-block;
+    width: 2px;
+    height: 1.05em;
+    background-color: #60a5fa;
+    vertical-align: -0.18em;
+    margin-left: 2px;
+    animation: ideCaretBlink 1s steps(1, end) infinite;
+}
+
+.stats-bar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
 }
 
 .stat-item {
-    background: var(--bg-body);
-    padding: 10px 25px;
-    border-radius: 15px;
+    background: var(--surface-subtle);
+    padding: 16px 12px;
+    border-radius: 12px;
     border: 1px solid var(--border-color);
+    text-align: center;
 }
 
-.stat-value { font-weight: bold; color: var(--primary-glow); }
+.stat-value {
+    display: block;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--primary-glow);
+    line-height: 1.2;
+}
 
-/* --- شبكة الأقسام (توزيع البطاقات) --- */
+.stat-label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+/* --- شريط حالة المزامنة --- */
+.sync-strip {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 14px 20px;
+    margin-bottom: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.92rem;
+}
+
+.sync-label {
+    font-weight: 700;
+    color: var(--text-main);
+    margin-left: 8px;
+}
+
+#sync-status-text {
+    color: var(--text-muted);
+}
+
+.sync-meta {
+    color: var(--text-muted);
+    font-size: 0.86rem;
+}
+
+/* --- عناوين الأقسام --- */
+.section-block {
+    margin-bottom: 48px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    margin: 0 0 4px;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.section-sub {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.96rem;
+}
+
+.results-counter {
+    font-weight: 700;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    white-space: nowrap;
+}
+
+/* --- شبكة المسارات الثمانية --- */
+.tracks-grid,
 #main-content {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 25px;
-    margin-top: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+    gap: 18px;
 }
 
 .section-card {
     background: var(--card-bg);
-    border-radius: 24px;
-    padding: 35px;
-    text-align: center;
+    border-radius: 16px;
+    padding: 24px;
     border: 1px solid var(--border-color);
-    position: relative;
-    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    animation: cardCodeEnter 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--stagger-idx, 0) * 24ms);
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s ease;
 }
 
 .section-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-3px);
     border-color: var(--primary-glow);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
 }
 
-/* أيقونة البرمجة داخل البطاقة */
-.code-icon {
-    font-size: 2.5rem;
-    color: var(--primary-glow);
-    margin-bottom: 15px;
-    display: block;
+.section-card:hover .track-icon {
+    transform: scale(1.06) rotate(-3deg);
+    border-color: var(--primary-glow);
 }
 
-/* --- صندوق التعليمات --- */
-.info-box {
-    background: var(--card-bg);
-    padding: 20px;
-    border-radius: 15px;
-    border-right: 5px solid var(--primary-glow);
-    margin: 20px 0 40px;
-    font-size: 1.1rem;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+.track-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
 }
 
-/* --- الأزرار --- */
-.start-btn, .back-btn {
-    background: var(--header-gradient);
-    color: white;
-    padding: 12px 30px;
-    border-radius: 12px;
-    text-decoration: none;
-    font-weight: bold;
-    display: inline-block;
-    border: none;
-    cursor: pointer;
-}
-/* --- تصميم زر إظهار/إخفاء الإجابة --- */
-.show-ans-btn {
-    background: linear-gradient(135deg, var(--primary-glow), var(--secondary-glow));
-    color: white;
-    border: none;
-    padding: 12px 25px;
+.track-icon {
+    width: 44px;
+    height: 44px;
     border-radius: 10px;
-    font-family: 'Tajawal', sans-serif;
-    font-weight: 600;
-    font-size: 0.95rem;
-    cursor: pointer;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-color);
+    color: var(--primary-glow);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s ease;
+}
+
+.track-count-text {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.section-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.12rem;
+    font-weight: 700;
+}
+
+.track-desc {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.track-actions {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin: 15px 0;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
 }
 
-/* تأثير عند تمرير الماوس */
-.show-ans-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
-    filter: brightness(1.1);
+.track-actions .start-btn,
+.track-actions .secondary-action-btn {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 0.88rem;
 }
 
-/* تأثير عند الضغط */
-.show-ans-btn:active {
-    transform: scale(0.96);
+/* --- أدوات التصفية والبحث --- */
+.explorer-toolbar {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
 }
 
-/* تنسيق خاص عندما يكون الزر في حالة "إخفاء" (اختياري) */
-.show-ans-btn.active {
-    background: #475569; /* لون رمادي هادئ عند فتح الحل */
-    box-shadow: none;
-}
-
-/* أيقونة داخل الزر */
-.show-ans-btn i {
-    font-size: 1rem;
-    transition: transform 0.3s ease;
-}
-
-/* تدوير الأيقونة عند الفتح */
-.show-ans-btn.active i {
-    transform: rotate(180deg);
-}   
-
-.start-btn:hover {
-    opacity: 0.9;
-    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
-}
-/* --- تعديل صندوق عرض الإجابة (الكود) --- */
-.answer-wrapper {
-    background-color: #0d1117 !important; /* لون خلفية GitHub الداكن */
+.source-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 4px;
+    background: var(--surface-subtle);
     border-radius: 12px;
-    margin-top: 20px;
-    padding: 20px;
-    border: 1px solid #30363d;
-    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
-    
-    /* منع الوراثة من RTL لضمان كتابة الكود من اليسار لليمين */
-    direction: ltr !important; 
-    text-align: left !important;
+}
+
+.filter-tab,
+.diff-tab {
+    background: transparent;
+    color: var(--text-muted);
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 38px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-tab:hover,
+.diff-tab:hover {
+    color: var(--text-main);
+}
+
+.filter-tab.active,
+.diff-tab.active,
+.lang-tab.active {
+    background: var(--card-bg);
+    color: var(--primary-glow);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.lang-tabs-bar {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 4px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.lang-tab {
+    background: transparent;
+    color: var(--text-muted);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    white-space: nowrap;
+    min-height: 38px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-tab:hover {
+    color: var(--text-main);
+}
+
+.filter-controls-row {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr auto;
+    gap: 12px;
+    align-items: center;
+}
+
+.search-field {
     position: relative;
+    display: flex;
+    align-items: center;
 }
 
-/* تنسيق النص داخل الكود */
-.answer-wrapper pre {
-    margin: 0;
-    overflow-x: auto; /* إضافة شريط تمرير إذا كان الكود طويلاً */
-}
-
-.answer-wrapper code {
-    font-family: 'Fira Code', 'Consolas', monospace !important;
-    font-size: 1rem;
-    line-height: 1.5;
-    color: #e6edf3 !important; /* لون نص فاتح ومريح */
-    white-space: pre; /* المحافظة على المسافات والأسطر في لغة C */
-    display: block;
-}
-
-/* تنسيق زر "نسخ الكود" ليكون في زاوية الصندوق */
-.copy-btn {
+.search-field i {
     position: absolute;
-    top: 10px;
-    right: 10px;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    color: #fff;
-    padding: 5px 10px;
+    right: 14px;
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.search-field input {
+    width: 100%;
+    padding: 10px 40px 10px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-body);
+    color: var(--text-main);
+    font-family: 'Tajawal', sans-serif;
+    font-size: 0.95rem;
+    min-height: 42px;
+}
+
+.search-field input:focus,
+.select-control:focus,
+.kata-input-group input:focus {
+    outline: 2px solid var(--primary-glow);
+    outline-offset: 1px;
+}
+
+.select-control {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-body);
+    color: var(--text-main);
+    font-family: 'Tajawal', sans-serif;
+    font-size: 0.92rem;
+    min-height: 42px;
+}
+
+.difficulty-group {
+    display: inline-flex;
+    gap: 4px;
+    padding: 4px;
+    background: var(--surface-subtle);
+    border-radius: 10px;
+}
+
+/* --- شريط استيراد تحدي Codewars --- */
+.kata-import-bar {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 24px;
+}
+
+.kata-import-form {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.kata-import-form label {
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--text-main);
+}
+
+.kata-input-group {
+    display: flex;
+    gap: 8px;
+    flex: 1;
+    min-width: 260px;
+}
+
+.kata-input-group input {
+    flex: 1;
+    padding: 9px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-body);
+    color: var(--text-main);
+    font-family: 'Fira Code', monospace;
+    font-size: 0.88rem;
+    direction: ltr;
+    text-align: left;
+    min-height: 42px;
+}
+
+.kata-feedback {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+/* --- بطاقات التحديات --- */
+.questions-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.question-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    animation: cardCodeEnter 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--stagger-idx, 0) * 22ms);
+    transition: border-color 0.18s ease, transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.question-card:hover {
+    border-color: var(--primary-glow);
+}
+
+.q-meta-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+}
+
+.q-source-name {
+    font-weight: 700;
+    color: var(--primary-glow);
+}
+
+.q-diff-text.easy {
+    color: var(--success);
+    font-weight: 700;
+}
+
+.q-diff-text.medium {
+    color: var(--warning);
+    font-weight: 700;
+}
+
+.q-diff-text.hard {
+    color: var(--danger);
+    font-weight: 700;
+}
+
+.q-title {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.q-desc {
+    margin: 0;
+    font-size: 0.96rem;
+    color: var(--text-muted);
+}
+
+.q-actions-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.q-primary-actions,
+.q-utility-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.show-ans-btn {
+    background-color: var(--primary-glow);
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    transition: background-color 0.16s ease;
+}
+
+.show-ans-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.show-ans-btn.active {
+    background-color: #475569;
+}
+
+.icon-toggle-btn {
+    background: var(--surface-subtle);
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 600;
+    font-size: 0.86rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.icon-toggle-btn:hover {
+    color: var(--text-main);
+    border-color: var(--primary-glow);
+}
+
+.icon-toggle-btn.is-solved {
+    color: var(--success);
+    border-color: var(--success);
+}
+
+.icon-toggle-btn.is-bookmarked {
+    color: var(--warning);
+    border-color: var(--warning);
+}
+
+/* --- محرر عرض الكود بنمط VS Code Dark+ --- */
+.answer-wrapper {
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    margin-top: 8px;
+    border: 1px solid #303033;
+    direction: ltr;
+    text-align: left;
+    overflow: hidden;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+    animation: vscodePanelReveal 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.vscode-header {
+    background-color: #252526;
+    border-bottom: 1px solid #1b1b1c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 10px;
+    min-height: 38px;
+}
+
+.vscode-tab {
+    background-color: #1e1e1e;
+    color: #e4e4e7;
+    border-top: 2px solid #007acc;
+    border-right: 1px solid #2d2d30;
+    padding: 8px 14px;
+    font-family: 'Fira Code', 'Consolas', monospace;
+    font-size: 0.8rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vscode-file-ext {
+    font-weight: 700;
+    font-size: 0.72rem;
+    color: #4fc1ff;
+}
+
+.vscode-file-ext.cs {
+    color: #9cdcfe;
+}
+
+.vscode-file-ext.java {
+    color: #ce9178;
+}
+
+.vscode-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.vscode-lang-label {
+    color: #9ca3af;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.76rem;
+}
+
+.copy-btn {
+    background: #2d2d30;
+    border: 1px solid #3e3e42;
+    color: #e4e4e7;
+    padding: 4px 10px;
     border-radius: 6px;
+    font-family: 'Tajawal', sans-serif;
     font-size: 0.8rem;
     cursor: pointer;
-    transition: 0.3s;
-    z-index: 10;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .copy-btn:hover {
-    background: var(--primary-glow);
-    border-color: transparent;
+    background: #007acc;
+    border-color: #007acc;
+    color: #ffffff;
 }
 
-/* تحسين زر "إظهار/إخفاء الحل" ليتناسب مع التصميم */
-.show-ans-btn {
-    margin-top: 15px;
-    font-family: 'Tajawal', sans-serif;
-    transition: 0.3s transform;
+.vscode-body {
+    overflow-x: auto;
+    padding: 10px 0;
+    background-color: #1e1e1e;
 }
 
-.show-ans-btn:active {
-    transform: scale(0.95);
+.vscode-code-table {
+    font-family: 'Fira Code', 'Consolas', monospace;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #d4d4d4;
+    min-width: max-content;
+    width: 100%;
 }
-/* --- زر التبديل العائم --- */
+
+.vscode-line {
+    display: flex;
+    padding: 0 14px 0 0;
+}
+
+.vscode-line:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.vscode-ln {
+    width: 44px;
+    flex-shrink: 0;
+    text-align: right;
+    padding-right: 12px;
+    color: #858585;
+    border-right: 1px solid #2d2d30;
+    margin-right: 14px;
+    user-select: none;
+}
+
+.vscode-lc {
+    white-space: pre;
+    color: #d4d4d4;
+}
+
+.vscode-statusbar {
+    background-color: #18181b;
+    border-top: 1px solid #2d2d30;
+    color: #9ca3af;
+    padding: 4px 12px;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.72rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ألوان VS Code Dark+ */
+.tok-kw { color: #569cd6; }
+.tok-ctrl { color: #c586c0; }
+.tok-type { color: #4ec9b0; }
+.tok-str { color: #ce9178; }
+.tok-num { color: #b5cea8; }
+.tok-cmt { color: #6a9955; font-style: italic; }
+.tok-prep { color: #c586c0; }
+.tok-fn { color: #dcdcaa; }
+.tok-attr { color: #dcdcaa; }
+.tok-op { color: #d4d4d4; }
+
+/* --- عرض السؤال الأصلي كما في الموقع المصدر --- */
+.original-detail-panel {
+    margin-top: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--surface-subtle);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    animation: vscodePanelReveal 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.original-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.original-statement-box {
+    direction: ltr;
+    text-align: left;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 16px 18px;
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--text-main);
+}
+
+.original-statement-box h4 {
+    margin: 0 0 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--primary-glow);
+}
+
+.original-statement-box p {
+    margin: 0 0 10px;
+}
+
+.original-statement-box p:last-child {
+    margin-bottom: 0;
+}
+
+.original-statement-box ul {
+    margin: 6px 0 10px;
+    padding-left: 20px;
+}
+
+.original-statement-box li {
+    margin-bottom: 6px;
+}
+
+.original-inline-pre {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    border: 1px solid #303033;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 8px 0;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.85rem;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+.detail-solution-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--text-main);
+}
+
+.detail-solution-note {
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+/* --- صفحات الأقسام الداخلية (section1..8.html) --- */
+.main-header {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 24px;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 800;
+}
+
+.info-box {
+    background: var(--card-bg);
+    padding: 18px 22px;
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    margin: 0 0 24px;
+    font-size: 1rem;
+    color: var(--text-muted);
+}
+
+.info-box p {
+    margin: 0;
+}
+
+.section-toolbar {
+    margin-bottom: 20px;
+}
+
+.load-more-wrap {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.empty-state,
+.loading-state,
+.error {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 40px 24px;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* --- زر تبديل الوضع الليلي --- */
 .theme-switch {
     position: fixed;
-    bottom: 30px; /* غيّرته للأسفل لسهولة الوصول */
-    left: 30px;
-    width: 55px;
-    height: 55px;
-    background: var(--primary-glow);
-    color: white;
+    bottom: 24px;
+    left: 24px;
+    width: 48px;
+    height: 48px;
+    background: var(--card-bg);
+    color: var(--text-main);
     border-radius: 50%;
-    border: none;
+    border: 1px solid var(--border-color);
     cursor: pointer;
-    z-index: 2000;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    z-index: 200;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-/* تحسين شكل الأسئلة في الصفحات الداخلية */
-.questions-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+.theme-switch:hover {
+    border-color: var(--primary-glow);
 }
 
-.question-card {
-    background: var(--card-bg);
-    border-radius: 20px;
-    padding: 25px;
-    border: 1px solid var(--border-color);
+.main-footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.92rem;
 }
 
-/* استجابة الشاشات الصغيرة */
-@media (max-width: 768px) {
-    .logo h1 { font-size: 2rem; }
-    .stats-bar { flex-direction: column; gap: 10px; }
-    #main-content { grid-template-columns: 1fr; }
+@keyframes ideCaretBlink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+
+@keyframes cardCodeEnter {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes vscodePanelReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    #code-ambient-canvas {
+        display: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar-nav {
+        display: none;
+    }
+
+    .filter-controls-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .stats-bar {
+        grid-template-columns: 1fr;
+    }
+
+    .track-actions {
+        flex-direction: column;
+    }
 }

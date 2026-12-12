@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node --check server.js && node --check script.js",
-    "lint": "node --check server.js && node --check script.js"
+    "sync": "node scripts/sync-feed.mjs",
+    "build": "node --check server.js && node --check src/services/sources.js && node --check scripts/sync-feed.mjs && node --check api-sources.js && node --check oop-challenges.js && node --check script.js",
+    "lint": "node --check server.js && node --check src/services/sources.js && node --check scripts/sync-feed.mjs && node --check api-sources.js && node --check oop-challenges.js && node --check script.js"
   },
   "dependencies": {
     "express": "^5.3.0"

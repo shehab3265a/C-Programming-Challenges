@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مسار البرمجة كائنية التوجه (OOP)</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <button class="theme-switch" onclick="toggleTheme()" title="تبديل الوضع الليلي" aria-label="تبديل الوضع الليلي">
+        <i id="theme-icon" class="fas fa-moon"></i>
+    </button>
+
+    <div class="container">
+        <header class="main-header">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
+                <a href="index.html" class="back-btn">
+                    <i class="fas fa-arrow-right"></i> العودة للرئيسية
+                </a>
+                <div class="logo">
+                    <h1 id="track-page-title">مسار البرمجة كائنية التوجه (OOP)</h1>
+                </div>
+            </div>
+            <p class="tagline" id="track-page-tagline">
+                تحديات عملية كاملة مع حلول بنمط VS Code ومزامنة حية مع المصادر العالمية
+            </p>
+        </header>
+
+        <section class="info-box">
+            <p>
+                <strong>ملاحظة:</strong> جميع الحلول في هذا المسار مكتوبة بالكامل وجاهزة للتجربة والتعديل، مع إبراز صيغة الكود بنمط VS Code.
+            </p>
+        </section>
+
+        <main id="section-content" class="questions-grid">
+            <div class="loading-state">
+                <p>جاري تحميل التحديات...</p>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <p>منصة احتراف C و C# و Java OOP &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script src="api-sources.js"></script>
+    <script src="oop-challenges.js"></script>
+    <script src="script.js"></script>
+    <script>
+        window.onload = () => {
+            applySavedTheme();
+            const params = new URLSearchParams(window.location.search);
+            const trackKey = params.get('track') || 'csharp-oop-classes';
+            if (typeof renderOopTrackPage === 'function') {
+                renderOopTrackPage(trackKey);
+            }
+        };
+    </script>
+</body>
+
+</html>

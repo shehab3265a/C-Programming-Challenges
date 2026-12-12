@@ -86,7 +86,8 @@ const programmingData = [
             { level: "hard", platform: "Func", q: "60: Swap by Reference.", a: `#include <stdio.h>\nvoid swap(int *a, int *b){ int t=*a; *a=*b; *b=t; }\nint main(){\n    int x=5, y=10; swap(&x, &y); printf("%d %d", x, y); return 0;\n}` }
         ]
     },
-// القسم 5: المصفوفات (61-75)
+
+    // القسم 5: المصفوفات (61-75)
     {
         title: "5. Arrays (1D & 2D)",
         questions: [
@@ -147,111 +148,49 @@ const programmingData = [
         ]
     }
 ];
-/* --- محرك تشغيل المنصة (Core Logic) --- */
 
-// 1. دالة عرض أسئلة القسم المحدد
-function renderSection(sectionIndex) {
-    const container = document.getElementById('section-content');
-    const data = programmingData[sectionIndex];
+const TRACK_KEYS = [
+    'basics',
+    'conditions',
+    'loops',
+    'functions',
+    'arrays',
+    'strings',
+    'pointers',
+    'algorithms'
+];
 
-    if (!container) return; // التأكد من وجود الحاوية في الصفحة
+const TRACK_INFO = [
+    { key: 'basics', ar: 'الأساسيات وأنواع البيانات', desc: 'المتغيرات، الإدخال والإخراج، والعمليات الحسابية الأساسية' },
+    { key: 'conditions', ar: 'الجمل الشرطية والتحكم', desc: 'بناء القرارات المنطقية عبر if و else و switch-case' },
+    { key: 'loops', ar: 'الحلقات التكرارية', desc: 'التكرار عبر for و while ومعالجة الأرقام والسلاسل العددية' },
+    { key: 'functions', ar: 'الدوال والاستدعاء الذاتي', desc: 'تنظيم الشيفرة في دوال والحلول بالـ Recursion' },
+    { key: 'arrays', ar: 'المصفوفات أحادية وثنائية البعد', desc: 'التعامل مع المصفوفات والمصفوفات الثنائية والبحث الخطي' },
+    { key: 'strings', ar: 'السلاسل النصية في C', desc: 'التعامل مع المحارف والمصفوفات النصية ودوال string.h' },
+    { key: 'pointers', ar: 'المؤشرات والتركيبات والذاكرة', desc: 'عناوين الذاكرة، malloc/free، وتصميم التراكيب Structs' },
+    { key: 'algorithms', ar: 'الخوارزميات والبحث والترتيب', desc: 'خوارزميات الفرز والبحث الثنائي ومسائل التفكير المنطقي' }
+];
 
-    if (!data) {
-        container.innerHTML = "<div class='error'>البيانات غير متوفرة لهذا القسم حالياً.</div>";
-        return;
-    }
+const TRACK_ICONS = ['fa-code', 'fa-code-branch', 'fa-redo', 'fa-layer-group', 'fa-table', 'fa-quote-right', 'fa-link', 'fa-magnifying-glass'];
 
-    container.innerHTML = ""; // مسح رسالة التحميل
+const state = {
+    allChallenges: [],
+    sourcesStatus: {},
+    lastUpdated: null,
+    trackLangFilter: 'all',
+    sourceFilter: 'all',
+    languageFilter: 'all',
+    categoryFilter: 'all',
+    difficultyFilter: 'all',
+    searchQuery: '',
+    visibleLimit: 24,
+    solvedIds: new Set(),
+    bookmarkedIds: new Set(),
+    sectionIndex: null
+};
 
-    data.questions.forEach((item, idx) => {
-        const card = document.createElement('div');
-        card.className = 'question-card animate__animated animate__fadeInUp';
-        
-        // بناء هيكل السؤال والحل
-        card.innerHTML = `
-            <div class="q-header">
-                <span class="q-number">التحدي رقم ${idx + 1}</span>
-                <span class="badge ${item.level}">${item.level.toUpperCase()}</span>
-            </div>
-            <div class="q-text">
-                <strong>المطلوب:</strong><br>
-                ${item.q.replace(/\n/g, '<br>')}
-            </div>
-            <button class="show-ans-btn" onclick="toggleAnswer(this)">عرض الحل النموذجي</button>
-            
-            <div class="answer-wrapper" style="display: none;">
-                <div class="code-toolbar">
-                    <span>C Programming Language</span>
-                    <button class="copy-btn" onclick="copyCode(this)">
-                        <i class="fas fa-copy"></i> نسخ الكود
-                    </button>
-                </div>
-                <pre><code class="c-code">${escapeHTML(item.a)}</code></pre>
-            </div>
-        `;
-        container.appendChild(card);
-    });
-}
-
-// 2. دالة إظهار وإخفاء الحل
-function toggleAnswer(btn) {
-    const wrapper = btn.nextElementSibling;
-    if (wrapper.style.display === "none") {
-        wrapper.style.display = "block";
-        btn.innerText = "إخفاء الحل";
-        btn.style.backgroundColor = "#6c757d"; // تغيير اللون عند الفتح
-    } else {
-        wrapper.style.display = "none";
-        btn.innerText = "عرض الحل النموذجي";
-        btn.style.backgroundColor = "var(--primary-color)";
-    }
-}
-
-// 3. دالة نسخ الكود إلى الحافظة
-function copyCode(btn) {
-    const codeArea = btn.closest('.answer-wrapper').querySelector('code');
-    const textToCopy = codeArea.innerText;
-
-    navigator.clipboard.writeText(textToCopy).then(() => {
-        const originalText = btn.innerHTML;
-        btn.innerHTML = '<i class="fas fa-check"></i> تم النسخ!';
-        btn.style.backgroundColor = "#28a745";
-        
-        setTimeout(() => {
-            btn.innerHTML = originalText;
-            btn.style.backgroundColor = "#444";
-        }, 2000);
-    }).catch(err => {
-        console.error('فشل النسخ: ', err);
-    });
-}
-// دالة عرض الأقسام في الصفحة الرئيسية
-function renderMainMenu() {
-    const mainContainer = document.getElementById('main-content');
-    if (!mainContainer) return;
-
-    // أيقونات توضيحية لكل قسم
-    const icons = ['fa-code', 'fa-split', 'fa-redo', 'fa-layer-group', 'fa-table', 'fa-quote-right', 'fa-link', 'fa-magnifying-glass'];
-
-    mainContainer.innerHTML = "";
-    programmingData.forEach((section, index) => {
-        const card = document.createElement('div');
-        card.className = 'section-card animate__animated animate__zoomIn';
-        card.innerHTML = `
-            <div style="font-size: 3rem; margin-bottom: 15px; color: var(--primary-glow);">
-                <i class="fas ${icons[index]}"></i>
-            </div>
-            <h3>${section.title}</h3>
-            <p style="color: #94a3b8; font-size: 0.9rem;">إجمالي ${section.questions.length} تمارين نموذجية</p>
-            <a href="section${index + 1}.html" class="start-btn">دخول المسار</a>
-        `;
-        mainContainer.appendChild(card);
-    });
-}
-
-// 4. دالة حماية النصوص (تحويل رموز HTML لتظهر كأكواد)
 function escapeHTML(str) {
-    return str.replace(/[&<>"']/g, function(m) {
+    return String(str || '').replace(/[&<>"']/g, function (m) {
         return {
             '&': '&amp;',
             '<': '&lt;',
@@ -262,30 +201,1165 @@ function escapeHTML(str) {
     });
 }
 
-/* --- تشغيل الصفحة الرئيسية تلقائياً --- */
-if (document.getElementById('main-content')) {
-    window.addEventListener('DOMContentLoaded', renderMainMenu);
+/* --- محرك تمييز الأكواد الآمن بنمط VS Code Dark+ --- */
+const CTRL_KEYWORDS = new Set([
+    'if', 'else', 'for', 'while', 'do', 'switch', 'case', 'default', 'break',
+    'continue', 'return', 'try', 'catch', 'finally', 'throw', 'throws', 'using', 'import', 'package', 'namespace'
+]);
+
+const DECL_KEYWORDS = new Set([
+    'public', 'private', 'protected', 'internal', 'static', 'final', 'readonly', 'const',
+    'virtual', 'override', 'abstract', 'sealed', 'interface', 'class', 'struct', 'enum',
+    'record', 'extends', 'implements', 'new', 'this', 'base', 'super', 'get', 'set',
+    'init', 'with', 'sizeof', 'volatile', 'synchronized', 'null', 'true', 'false', 'in', 'is', 'as'
+]);
+
+const TYPE_KEYWORDS = new Set([
+    'void', 'int', 'long', 'short', 'byte', 'float', 'double', 'decimal', 'char', 'bool',
+    'boolean', 'string', 'String', 'var', 'size_t', 'FILE', 'Object', 'List', 'ArrayList',
+    'Collections', 'Console', 'System', 'Math', 'Arrays', 'Objects', 'ArgumentException',
+    'ArgumentOutOfRangeException', 'IndexOutOfRangeException', 'IllegalArgumentException'
+]);
+
+function highlightLineTokens(line) {
+    let out = '';
+    let i = 0;
+    const len = line.length;
+
+    while (i < len) {
+        const ch = line[i];
+
+        // Single-line comment
+        if (ch === '/' && line[i + 1] === '/') {
+            out += `<span class="tok-cmt">${escapeHTML(line.slice(i))}</span>`;
+            break;
+        }
+
+        // Preprocessor directive (#include, #define)
+        if (ch === '#' && line.slice(0, i).trim() === '') {
+            const spaceIdx = line.indexOf(' ', i);
+            if (spaceIdx === -1) {
+                out += `<span class="tok-prep">${escapeHTML(line.slice(i))}</span>`;
+                break;
+            }
+            out += `<span class="tok-prep">${escapeHTML(line.slice(i, spaceIdx))}</span>`;
+            i = spaceIdx;
+            continue;
+        }
+
+        // Angle-bracket header in #include <stdio.h>
+        if (ch === '<' && line.trimStart().startsWith('#include')) {
+            const end = line.indexOf('>', i + 1);
+            if (end !== -1) {
+                out += `<span class="tok-str">${escapeHTML(line.slice(i, end + 1))}</span>`;
+                i = end + 1;
+                continue;
+            }
+        }
+
+        // Annotation / Attribute (@Override)
+        if (ch === '@' && /[A-Za-z_]/.test(line[i + 1] || '')) {
+            let j = i + 1;
+            while (j < len && /[A-Za-z0-9_]/.test(line[j])) j++;
+            out += `<span class="tok-attr">${escapeHTML(line.slice(i, j))}</span>`;
+            i = j;
+            continue;
+        }
+
+        // String or char literal
+        if (ch === '"' || ch === "'") {
+            const quote = ch;
+            let j = i + 1;
+            while (j < len) {
+                if (line[j] === '\\' && j + 1 < len) {
+                    j += 2;
+                    continue;
+                }
+                if (line[j] === quote) {
+                    j++;
+                    break;
+                }
+                j++;
+            }
+            out += `<span class="tok-str">${escapeHTML(line.slice(i, j))}</span>`;
+            i = j;
+            continue;
+        }
+
+        // Numbers
+        if (/[0-9]/.test(ch) && (i === 0 || !/[A-Za-z_]/.test(line[i - 1]))) {
+            let j = i;
+            while (j < len && /[0-9.xXa-fA-FmMfFlL]/.test(line[j])) j++;
+            out += `<span class="tok-num">${escapeHTML(line.slice(i, j))}</span>`;
+            i = j;
+            continue;
+        }
+
+        // Identifiers / Keywords / Types / Functions
+        if (/[A-Za-z_]/.test(ch)) {
+            let j = i + 1;
+            while (j < len && /[A-Za-z0-9_]/.test(line[j])) j++;
+            const word = line.slice(i, j);
+            let look = j;
+            while (look < len && line[look] === ' ') look++;
+            const isCall = line[look] === '(';
+
+            if (CTRL_KEYWORDS.has(word)) {
+                out += `<span class="tok-ctrl">${escapeHTML(word)}</span>`;
+            } else if (DECL_KEYWORDS.has(word)) {
+                out += `<span class="tok-kw">${escapeHTML(word)}</span>`;
+            } else if (TYPE_KEYWORDS.has(word)) {
+                out += `<span class="tok-type">${escapeHTML(word)}</span>`;
+            } else if (isCall) {
+                out += `<span class="tok-fn">${escapeHTML(word)}</span>`;
+            } else {
+                out += escapeHTML(word);
+            }
+            i = j;
+            continue;
+        }
+
+        out += escapeHTML(ch);
+        i++;
+    }
+
+    return out || ' ';
 }
+
+function buildVsCodeEditorHtml(code, langKey, options = {}) {
+    const raw = String(code || '').replace(/\r\n/g, '\n');
+    const lines = raw.split('\n');
+    const visible = Boolean(options.visible);
+    const customLabel = options.customLabel || null;
+    const meta = langKey === 'csharp'
+        ? { file: 'Program.cs', ext: 'C#', extClass: 'cs', langName: 'C# (.NET)' }
+        : langKey === 'java'
+            ? { file: 'Main.java', ext: 'JAVA', extClass: 'java', langName: 'Java' }
+            : { file: 'main.c', ext: 'C', extClass: 'c', langName: 'C (ISO C11)' };
+
+    const linesHtml = lines.map((line, idx) => (
+        `<div class="vscode-line"><span class="vscode-ln">${idx + 1}</span><span class="vscode-lc">${highlightLineTokens(line)}</span></div>`
+    )).join('');
+
+    return `
+        <div class="answer-wrapper" style="display: ${visible ? 'block' : 'none'};">
+            <div class="vscode-header">
+                <div class="vscode-tab">
+                    <span class="vscode-file-ext ${meta.extClass}">${meta.ext}</span>
+                    <span>${meta.file}</span>
+                </div>
+                <div class="vscode-actions">
+                    <span class="vscode-lang-label">${escapeHTML(customLabel || meta.langName)}</span>
+                    <button type="button" class="copy-btn">
+                        <i class="fas fa-copy"></i> نسخ الكود
+                    </button>
+                </div>
+            </div>
+            <div class="vscode-body">
+                <div class="vscode-code-table">${linesHtml}</div>
+            </div>
+            <div class="vscode-statusbar">
+                <span>Ln ${lines.length}, Col 1</span>
+                <span>UTF-8 · LF · Spaces: 4 · ${meta.langName}</span>
+            </div>
+        </div>
+    `;
+}
+
+function getApi() {
+    if (window.ChallengeHubAPI) return window.ChallengeHubAPI;
+    return {
+        TRACK_KEYS,
+        safeHttpsUrl: (raw) => {
+            try {
+                const u = new URL(String(raw || ''));
+                return u.protocol === 'https:' ? u.toString() : null;
+            } catch {
+                return null;
+            }
+        },
+        normalizeBuiltinSections: (sections) => {
+            const list = [];
+            sections.forEach((sec, secIdx) => {
+                const cat = TRACK_KEYS[secIdx] || 'basics';
+                (sec.questions || []).forEach((q, qIdx) => {
+                    list.push({
+                        id: `builtin-${secIdx + 1}-${qIdx + 1}`,
+                        source: 'builtin',
+                        sourceLabel: 'تحديات C الأساسية',
+                        language: 'c',
+                        languages: ['c'],
+                        category: cat,
+                        title: q.q,
+                        description: `تمرين تطبيقي في ${sec.title} مع الحل النموذجي بلغة C.`,
+                        difficulty: q.level,
+                        difficultyLabel: q.level === 'easy' ? 'سهل' : q.level === 'medium' ? 'متوسط' : 'صعب',
+                        tags: [q.platform || 'C'],
+                        url: null,
+                        solution: q.a,
+                        sectionIndex: secIdx
+                    });
+                });
+            });
+            return list;
+        },
+        fetchLiveChallenges: async ({ force = false } = {}) => {
+            const res = await fetch(force ? '/api/challenges?refresh=1' : '/api/challenges');
+            if (!res.ok) return { items: [], sourcesStatus: {}, lastUpdated: null };
+            return res.json();
+        },
+        fetchChallengeDetail: async (id) => {
+            const res = await fetch(`/api/challenge-detail?id=${encodeURIComponent(id)}`);
+            const data = await res.json();
+            if (!res.ok || !data.detail) throw new Error(data.error || 'تعذر جلب تفاصيل السؤال');
+            return data.detail;
+        },
+        getCustomKatas: () => [],
+        getSolvedIds: () => new Set(),
+        toggleSolvedId: (id) => {
+            if (state.solvedIds.has(id)) state.solvedIds.delete(id);
+            else state.solvedIds.add(id);
+            return state.solvedIds;
+        },
+        getBookmarkedIds: () => new Set(),
+        toggleBookmarkedId: (id) => {
+            if (state.bookmarkedIds.has(id)) state.bookmarkedIds.delete(id);
+            else state.bookmarkedIds.add(id);
+            return state.bookmarkedIds;
+        }
+    };
+}
+
+function getOopTracks() {
+    return window.OOPChallengesBank ? window.OOPChallengesBank.OOP_TRACKS : [];
+}
+
+function getOopItems() {
+    return window.OOPChallengesBank ? window.OOPChallengesBank.getNormalizedOopChallenges() : [];
+}
+
+function formatDifficultyAr(diff) {
+    if (diff === 'easy') return 'سهل';
+    if (diff === 'medium') return 'متوسط';
+    return 'صعب';
+}
+
+function formatLanguageLabel(item) {
+    if (Array.isArray(item.languages) && item.languages.length > 1) {
+        return item.languages.map((l) => (l === 'csharp' ? 'C#' : l === 'java' ? 'Java' : 'C')).join(' / ');
+    }
+    const l = item.language || 'c';
+    if (l === 'csharp') return 'C#';
+    if (l === 'java') return 'Java';
+    if (l === 'multi') return 'C / C# / Java';
+    return 'C';
+}
+
+function getTrackLabel(categoryKey) {
+    const idx = TRACK_KEYS.indexOf(categoryKey);
+    if (idx >= 0) return TRACK_INFO[idx].ar;
+    const oopTrack = getOopTracks().find((t) => t.key === categoryKey);
+    return oopTrack ? oopTrack.ar : 'تحدي برمجي';
+}
+
+function renderOriginalStatementBlocks(blocks) {
+    if (!Array.isArray(blocks) || blocks.length === 0) {
+        return '<p>لا يوجد نص تفصيلي متاح، يمكنك فتح التحدي من زر الموقع الأصلي.</p>';
+    }
+    let html = '';
+    let inList = false;
+
+    const closeList = () => {
+        if (inList) {
+            html += '</ul>';
+            inList = false;
+        }
+    };
+
+    for (const block of blocks) {
+        if (block.type === 'li') {
+            if (!inList) {
+                html += '<ul>';
+                inList = true;
+            }
+            html += `<li>${escapeHTML(block.text)}</li>`;
+        } else {
+            closeList();
+            if (block.type === 'heading') {
+                html += `<h4>${escapeHTML(block.text)}</h4>`;
+            } else if (block.type === 'code') {
+                html += `<pre class="original-inline-pre">${escapeHTML(block.text)}</pre>`;
+            } else {
+                html += `<p>${escapeHTML(block.text)}</p>`;
+            }
+        }
+    }
+    closeList();
+    return html;
+}
+
+function createChallengeCard(item) {
+    const api = getApi();
+    const isSolved = state.solvedIds.has(item.id);
+    const isBookmarked = state.bookmarkedIds.has(item.id);
+    const safeUrl = api.safeHttpsUrl(item.url);
+
+    const card = document.createElement('article');
+    card.className = 'question-card';
+    card.dataset.challengeId = item.id;
+
+    const tagsText = Array.isArray(item.tags) && item.tags.length > 0
+        ? item.tags.slice(0, 3).map(escapeHTML).join(' · ')
+        : '';
+
+    const diffLabelText = item.difficultyLabel && item.difficultyLabel !== formatDifficultyAr(item.difficulty)
+        ? `${formatDifficultyAr(item.difficulty)} (${escapeHTML(item.difficultyLabel)})`
+        : formatDifficultyAr(item.difficulty);
+
+    const solvedCountText = typeof item.solvedCount === 'number' && item.solvedCount > 0
+        ? `<span aria-hidden="true">·</span><span class="tabular-nums">${item.solvedCount.toLocaleString('en-US')} حل</span>`
+        : '';
+
+    const tagsFragment = tagsText
+        ? `<span aria-hidden="true">·</span><span>${tagsText}</span>`
+        : '';
+
+    const editorLang = item.language === 'csharp' || item.language === 'java' ? item.language : 'c';
+    const solutionBlock = item.solution ? buildVsCodeEditorHtml(item.solution, editorLang) : '';
+    const externalDetailPanel = !item.solution
+        ? `<div class="original-detail-panel" style="display: none;"></div>`
+        : '';
+
+    const primaryActionHtml = item.solution
+        ? `<button type="button" class="show-ans-btn"><i class="fas fa-code"></i> عرض الحل في VS Code</button>`
+        : `<button type="button" class="show-ans-btn js-open-detail"><i class="fas fa-book-open"></i> عرض السؤال والحل</button>`;
+
+    const externalSiteLink = safeUrl
+        ? `<a href="${escapeHTML(safeUrl)}" target="_blank" rel="noopener noreferrer" class="secondary-action-btn"><i class="fas fa-arrow-up-right-from-square"></i> فتح في ${escapeHTML(item.sourceLabel)}</a>`
+        : '';
+
+    card.innerHTML = `
+        <div class="q-meta-line">
+            <span class="q-source-name">${escapeHTML(item.sourceLabel)}</span>
+            <span aria-hidden="true">·</span>
+            <span>${escapeHTML(formatLanguageLabel(item))}</span>
+            <span aria-hidden="true">·</span>
+            <span>${escapeHTML(getTrackLabel(item.category))}</span>
+            <span aria-hidden="true">·</span>
+            <span class="q-diff-text ${escapeHTML(item.difficulty)}">${diffLabelText}</span>
+            ${solvedCountText}
+            ${tagsFragment}
+        </div>
+        <h3 class="q-title">${escapeHTML(item.title)}</h3>
+        <p class="q-desc">${escapeHTML(item.description || '')}</p>
+        <div class="q-actions-row">
+            <div class="q-primary-actions">
+                ${primaryActionHtml}
+                ${externalSiteLink}
+            </div>
+            <div class="q-utility-actions">
+                <button type="button" class="icon-toggle-btn js-solve-btn ${isSolved ? 'is-solved' : ''}" aria-pressed="${isSolved}">
+                    <i class="fas ${isSolved ? 'fa-check-circle' : 'fa-circle'}"></i>
+                    <span>${isSolved ? 'تم الحل' : 'تحديد كمحلول'}</span>
+                </button>
+                <button type="button" class="icon-toggle-btn js-bookmark-btn ${isBookmarked ? 'is-bookmarked' : ''}" aria-pressed="${isBookmarked}">
+                    <i class="fas fa-bookmark"></i>
+                    <span>${isBookmarked ? 'محفوظ' : 'حفظ'}</span>
+                </button>
+            </div>
+        </div>
+        ${solutionBlock}
+        ${externalDetailPanel}
+    `;
+
+    const showBtn = card.querySelector('.show-ans-btn');
+    if (showBtn && item.solution) {
+        showBtn.addEventListener('click', () => toggleAnswer(showBtn));
+    }
+
+    const detailBtn = card.querySelector('.js-open-detail');
+    const detailPanel = card.querySelector('.original-detail-panel');
+    if (detailBtn && detailPanel) {
+        let loaded = false;
+        detailBtn.addEventListener('click', async () => {
+            const isHidden = detailPanel.style.display === 'none';
+            if (!isHidden) {
+                detailPanel.style.display = 'none';
+                detailBtn.classList.remove('active');
+                detailBtn.innerHTML = '<i class="fas fa-book-open"></i> عرض السؤال والحل';
+                return;
+            }
+
+            detailPanel.style.display = 'flex';
+            detailBtn.classList.add('active');
+            detailBtn.innerHTML = '<i class="fas fa-eye-slash"></i> إخفاء السؤال والحل';
+
+            if (loaded) return;
+            detailPanel.innerHTML = '<div class="loading-state">جاري جلب نص السؤال والحل من الموقع الأصلي...</div>';
+
+            try {
+                const detail = await api.fetchChallengeDetail(item.id);
+                const codeToDisplay = detail.solutionCode || detail.starterCode;
+                const codeRoleLabel = detail.solutionCode ? 'الحل المرجعي' : 'قالب البداية (Starter)';
+                const codeLang = detail.language === 'csharp' || detail.language === 'java' ? detail.language : 'c';
+
+                const codeSectionHtml = codeToDisplay
+                    ? `
+                        <div class="detail-solution-heading">
+                            <span>${detail.solutionCode ? 'الإجابة في VS Code' : 'قالب الحل في VS Code'}</span>
+                            ${detail.solutionNote ? `<span class="detail-solution-note">${escapeHTML(detail.solutionNote)}</span>` : ''}
+                        </div>
+                        ${buildVsCodeEditorHtml(codeToDisplay, codeLang, { visible: true, customLabel: codeRoleLabel })}
+                    `
+                    : (detail.solutionNote ? `<div class="detail-solution-note">${escapeHTML(detail.solutionNote)}</div>` : '');
+
+                detailPanel.innerHTML = `
+                    <div class="original-panel-header">
+                        <span>نص السؤال كما في ${escapeHTML(item.sourceLabel)}</span>
+                    </div>
+                    <div class="original-statement-box">
+                        ${renderOriginalStatementBlocks(detail.blocks)}
+                    </div>
+                    ${codeSectionHtml}
+                `;
+
+                const copyBtn = detailPanel.querySelector('.copy-btn');
+                if (copyBtn && codeToDisplay) {
+                    copyBtn.addEventListener('click', () => copyRawSolution(copyBtn, codeToDisplay));
+                }
+                loaded = true;
+            } catch (err) {
+                detailPanel.innerHTML = `<div class="error">${escapeHTML(err.message || 'تعذر تحميل السؤال من المصدر.')}</div>`;
+            }
+        });
+    }
+
+    const copyBtn = card.querySelector('.copy-btn');
+    if (copyBtn && item.solution) {
+        copyBtn.addEventListener('click', () => copyRawSolution(copyBtn, item.solution));
+    }
+
+    const solveBtn = card.querySelector('.js-solve-btn');
+    if (solveBtn) {
+        solveBtn.addEventListener('click', () => {
+            state.solvedIds = api.toggleSolvedId(item.id);
+            const active = state.solvedIds.has(item.id);
+            solveBtn.classList.toggle('is-solved', active);
+            solveBtn.setAttribute('aria-pressed', String(active));
+            solveBtn.innerHTML = `<i class="fas ${active ? 'fa-check-circle' : 'fa-circle'}"></i><span>${active ? 'تم الحل' : 'تحديد كمحلول'}</span>`;
+            updateDashboardStats();
+        });
+    }
+
+    const bookmarkBtn = card.querySelector('.js-bookmark-btn');
+    if (bookmarkBtn) {
+        bookmarkBtn.addEventListener('click', () => {
+            state.bookmarkedIds = api.toggleBookmarkedId(item.id);
+            const active = state.bookmarkedIds.has(item.id);
+            bookmarkBtn.classList.toggle('is-bookmarked', active);
+            bookmarkBtn.setAttribute('aria-pressed', String(active));
+            bookmarkBtn.innerHTML = `<i class="fas fa-bookmark"></i><span>${active ? 'محفوظ' : 'حفظ'}</span>`;
+            if (state.sourceFilter === 'bookmarked') {
+                renderExplorerFeed();
+            }
+        });
+    }
+
+    return card;
+}
+
+function toggleAnswer(btn) {
+    const card = btn.closest('.question-card');
+    const wrapper = card ? card.querySelector('.answer-wrapper') : btn.nextElementSibling;
+    if (!wrapper) return;
+    const isHidden = wrapper.style.display === 'none';
+    if (isHidden) {
+        wrapper.style.display = 'block';
+        btn.classList.add('active');
+        btn.innerHTML = '<i class="fas fa-eye-slash"></i> إخفاء المحرر';
+    } else {
+        wrapper.style.display = 'none';
+        btn.classList.remove('active');
+        btn.innerHTML = '<i class="fas fa-code"></i> عرض الحل في VS Code';
+    }
+}
+
+function copyRawSolution(btn, rawCode) {
+    navigator.clipboard.writeText(rawCode).then(() => {
+        const originalHtml = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-check"></i> تم النسخ';
+        setTimeout(() => {
+            btn.innerHTML = originalHtml;
+        }, 1800);
+    }).catch(() => {
+        // Clipboard permission denied
+    });
+}
+
+function matchesLanguage(item, langFilter) {
+    if (!langFilter || langFilter === 'all') return true;
+    if (Array.isArray(item.languages) && item.languages.includes(langFilter)) return true;
+    return item.language === langFilter || item.language === 'multi';
+}
+
+function getFilteredChallenges() {
+    return state.allChallenges.filter((item) => {
+        if (state.sourceFilter === 'bookmarked') {
+            if (!state.bookmarkedIds.has(item.id)) return false;
+        } else if (state.sourceFilter !== 'all' && item.source !== state.sourceFilter) {
+            return false;
+        }
+
+        if (!matchesLanguage(item, state.languageFilter)) {
+            return false;
+        }
+
+        if (state.categoryFilter !== 'all' && item.category !== state.categoryFilter) {
+            return false;
+        }
+
+        if (state.difficultyFilter !== 'all' && item.difficulty !== state.difficultyFilter) {
+            return false;
+        }
+
+        if (state.searchQuery) {
+            const hay = `${item.title} ${item.description || ''} ${(item.tags || []).join(' ')} ${item.sourceLabel} ${formatLanguageLabel(item)}`.toLowerCase();
+            if (!hay.includes(state.searchQuery)) return false;
+        }
+
+        return true;
+    });
+}
+
+function renderMainMenu() {
+    const mainContainer = document.getElementById('main-content');
+    if (!mainContainer) return;
+
+    mainContainer.innerHTML = '';
+
+    const cTracks = programmingData.map((section, index) => ({
+        key: TRACK_KEYS[index],
+        language: 'c',
+        languageLabel: 'C',
+        title: section.title,
+        desc: TRACK_INFO[index] ? TRACK_INFO[index].desc : '',
+        icon: TRACK_ICONS[index],
+        href: `section${index + 1}.html`,
+        baseCount: section.questions.length
+    }));
+
+    const oopTracks = getOopTracks().map((t) => ({
+        key: t.key,
+        language: t.language,
+        languageLabel: `${t.languageLabel} OOP`,
+        title: t.title,
+        desc: t.desc,
+        icon: t.icon,
+        href: `track.html?track=${encodeURIComponent(t.key)}`,
+        baseCount: t.questions.length
+    }));
+
+    const allTracks = [...cTracks, ...oopTracks].filter((t) => (
+        state.trackLangFilter === 'all' || t.language === state.trackLangFilter
+    ));
+
+    allTracks.forEach((track, idx) => {
+        const liveTrackCount = state.allChallenges.filter((item) => item.category === track.key).length;
+        const countDisplay = liveTrackCount > 0 ? liveTrackCount : track.baseCount;
+
+        const card = document.createElement('div');
+        card.className = 'section-card';
+        card.style.setProperty('--stagger-idx', String(Math.min(idx, 8)));
+        card.innerHTML = `
+            <div class="track-card-top">
+                <span class="track-icon"><i class="fas ${escapeHTML(track.icon)}"></i></span>
+                <span class="track-count-text tabular-nums">${escapeHTML(track.languageLabel)} · ${countDisplay} تحدي</span>
+            </div>
+            <div>
+                <h3>${escapeHTML(track.title)}</h3>
+                <p class="track-desc">${escapeHTML(track.desc)}</p>
+            </div>
+            <div class="track-actions">
+                <a href="${escapeHTML(track.href)}" class="start-btn">فتح المسار</a>
+                <button type="button" class="secondary-action-btn js-filter-track" data-track="${escapeHTML(track.key)}" data-lang="${escapeHTML(track.language)}">تصفية هنا</button>
+            </div>
+        `;
+
+        const filterBtn = card.querySelector('.js-filter-track');
+        if (filterBtn) {
+            filterBtn.addEventListener('click', () => {
+                state.categoryFilter = track.key;
+                state.languageFilter = track.language;
+                state.visibleLimit = 24;
+                const catSelect = document.getElementById('category-filter-select');
+                if (catSelect) catSelect.value = track.key;
+                const langSelect = document.getElementById('language-filter-select');
+                if (langSelect) langSelect.value = track.language;
+                renderExplorerFeed();
+                const explorerEl = document.getElementById('explorer-section');
+                if (explorerEl) explorerEl.scrollIntoView({ behavior: 'smooth' });
+            });
+        }
+
+        mainContainer.appendChild(card);
+    });
+}
+
+function renderExplorerFeed() {
+    const feedEl = document.getElementById('challenges-feed');
+    const countLabel = document.getElementById('explorer-count-label');
+    const loadMoreWrap = document.getElementById('load-more-container');
+    if (!feedEl) return;
+
+    const filtered = getFilteredChallenges();
+    if (countLabel) {
+        countLabel.textContent = `${filtered.length} تحدي`;
+    }
+
+    feedEl.innerHTML = '';
+    if (filtered.length === 0) {
+        feedEl.innerHTML = `
+            <div class="empty-state">
+                <p>لا توجد تحديات مطابقة لخيارات التصفية الحالية. جرّب تغيير اللغة أو المصدر أو كلمة البحث.</p>
+            </div>
+        `;
+        if (loadMoreWrap) loadMoreWrap.style.display = 'none';
+        return;
+    }
+
+    const slice = filtered.slice(0, state.visibleLimit);
+    slice.forEach((item, idx) => {
+        const card = createChallengeCard(item);
+        card.style.setProperty('--stagger-idx', String(Math.min(idx, 8)));
+        feedEl.appendChild(card);
+    });
+
+    if (loadMoreWrap) {
+        loadMoreWrap.style.display = filtered.length > state.visibleLimit ? 'block' : 'none';
+    }
+}
+
+function updateDashboardStats() {
+    const totalEl = document.getElementById('stat-total-count');
+    const sourcesEl = document.getElementById('stat-sources-count');
+    const solvedEl = document.getElementById('stat-solved-count');
+
+    if (totalEl) totalEl.textContent = String(state.allChallenges.length);
+    if (solvedEl) solvedEl.textContent = String(state.solvedIds.size);
+    if (sourcesEl) {
+        const activeExternal = Object.values(state.sourcesStatus || {}).filter((s) => s && s.ok).length;
+        sourcesEl.textContent = String(1 + activeExternal);
+    }
+}
+
+function updateSyncBanner(fromCache) {
+    const textEl = document.getElementById('sync-status-text');
+    const timeEl = document.getElementById('sync-last-updated');
+    if (!textEl) return;
+
+    const labels = {
+        codeforces: 'Codeforces',
+        codewars: 'Codewars',
+        geeksforgeeks: 'GeeksforGeeks'
+    };
+
+    const parts = Object.entries(labels).map(([key, label]) => {
+        const st = state.sourcesStatus[key];
+        if (!st) return `${label}: قيد الانتظار`;
+        return st.ok ? `${label} (${st.count})` : `${label} (غير متاح)`;
+    });
+
+    textEl.textContent = `${parts.join(' · ')}${fromCache ? ' · من الذاكرة المؤقتة' : ' · محدّث مباشرة'}`;
+
+    if (timeEl && state.lastUpdated) {
+        try {
+            const d = new Date(state.lastUpdated);
+            timeEl.textContent = `آخر تحديث: ${d.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' })}`;
+        } catch {
+            timeEl.textContent = '';
+        }
+    }
+}
+
+async function loadAllChallenges({ force = false } = {}) {
+    const api = getApi();
+    state.solvedIds = api.getSolvedIds();
+    state.bookmarkedIds = api.getBookmarkedIds();
+
+    const builtinC = api.normalizeBuiltinSections(programmingData);
+    const builtinOop = getOopItems();
+    const customKatas = api.getCustomKatas();
+
+    if (state.allChallenges.length === 0) {
+        state.allChallenges = [...customKatas, ...builtinOop, ...builtinC];
+        renderMainMenu();
+        renderExplorerFeed();
+        updateDashboardStats();
+    }
+
+    const refreshBtn = document.getElementById('refresh-sources-btn');
+    const refreshIcon = refreshBtn ? refreshBtn.querySelector('i') : null;
+    if (refreshBtn) {
+        refreshBtn.disabled = true;
+    }
+    if (refreshIcon) {
+        refreshIcon.classList.add('fa-spin');
+    }
+
+    const liveResult = await api.fetchLiveChallenges({ force });
+    const liveItems = Array.isArray(liveResult.items) ? liveResult.items : [];
+
+    const seen = new Set();
+    const merged = [];
+    for (const item of [...customKatas, ...builtinOop, ...liveItems, ...builtinC]) {
+        if (!seen.has(item.id)) {
+            seen.add(item.id);
+            merged.push(item);
+        }
+    }
+
+    state.allChallenges = merged;
+    state.sourcesStatus = liveResult.sourcesStatus || {};
+    state.lastUpdated = liveResult.lastUpdated;
+
+    renderMainMenu();
+    renderExplorerFeed();
+    updateDashboardStats();
+    updateSyncBanner(Boolean(liveResult.fromClientCache));
+
+    if (refreshBtn) {
+        refreshBtn.disabled = false;
+    }
+    if (refreshIcon) {
+        refreshIcon.classList.remove('fa-spin');
+    }
+}
+
+function bindExplorerEvents() {
+    const trackLangTabs = document.querySelectorAll('[data-track-lang]');
+    trackLangTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+            trackLangTabs.forEach((t) => t.classList.remove('active'));
+            tab.classList.add('active');
+            state.trackLangFilter = tab.dataset.trackLang || 'all';
+            renderMainMenu();
+        });
+    });
+
+    const sourceTabs = document.querySelectorAll('.source-tabs .filter-tab');
+    sourceTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+            sourceTabs.forEach((t) => t.classList.remove('active'));
+            tab.classList.add('active');
+            state.sourceFilter = tab.dataset.source || 'all';
+            state.visibleLimit = 24;
+            renderExplorerFeed();
+        });
+    });
+
+    const diffTabs = document.querySelectorAll('.difficulty-group .diff-tab');
+    diffTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+            diffTabs.forEach((t) => t.classList.remove('active'));
+            tab.classList.add('active');
+            state.difficultyFilter = tab.dataset.difficulty || 'all';
+            state.visibleLimit = 24;
+            renderExplorerFeed();
+        });
+    });
+
+    const langSelect = document.getElementById('language-filter-select');
+    if (langSelect) {
+        langSelect.addEventListener('change', () => {
+            state.languageFilter = langSelect.value || 'all';
+            state.visibleLimit = 24;
+            renderExplorerFeed();
+        });
+    }
+
+    const categorySelect = document.getElementById('category-filter-select');
+    if (categorySelect) {
+        categorySelect.addEventListener('change', () => {
+            state.categoryFilter = categorySelect.value || 'all';
+            state.visibleLimit = 24;
+            renderExplorerFeed();
+        });
+    }
+
+    const searchInput = document.getElementById('challenge-search-input');
+    if (searchInput) {
+        searchInput.addEventListener('input', () => {
+            state.searchQuery = searchInput.value.trim().toLowerCase();
+            state.visibleLimit = 24;
+            renderExplorerFeed();
+        });
+    }
+
+    const refreshBtn = document.getElementById('refresh-sources-btn');
+    if (refreshBtn) {
+        refreshBtn.addEventListener('click', () => loadAllChallenges({ force: true }));
+    }
+
+    const loadMoreBtn = document.getElementById('load-more-btn');
+    if (loadMoreBtn) {
+        loadMoreBtn.addEventListener('click', () => {
+            state.visibleLimit += 24;
+            renderExplorerFeed();
+        });
+    }
+
+    const kataForm = document.getElementById('kata-import-form');
+    if (kataForm) {
+        kataForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const input = document.getElementById('kata-slug-input');
+            const feedback = document.getElementById('kata-import-feedback');
+            const submitBtn = document.getElementById('kata-import-submit');
+            if (!input || !feedback || !submitBtn) return;
+
+            const slug = input.value.trim();
+            if (!slug) {
+                feedback.textContent = 'يرجى إدخال Slug صالح للتحدي من Codewars.';
+                return;
+            }
+
+            submitBtn.disabled = true;
+            feedback.textContent = 'جاري جلب التحدي من Codewars...';
+
+            try {
+                const api = getApi();
+                const kata = await api.lookupCodewarsKata(slug);
+                state.allChallenges = [
+                    kata,
+                    ...state.allChallenges.filter((item) => item.id !== kata.id)
+                ];
+                state.sourceFilter = 'codewars';
+                sourceTabs.forEach((t) => {
+                    t.classList.toggle('active', t.dataset.source === 'codewars');
+                });
+                state.languageFilter = 'all';
+                if (langSelect) langSelect.value = 'all';
+                state.categoryFilter = 'all';
+                if (categorySelect) categorySelect.value = 'all';
+                state.searchQuery = '';
+                if (searchInput) searchInput.value = '';
+                renderMainMenu();
+                renderExplorerFeed();
+                updateDashboardStats();
+                input.value = '';
+                feedback.textContent = `تمت إضافة "${kata.title}" بنجاح.`;
+            } catch (err) {
+                feedback.textContent = err.message || 'تعذر جلب التحدي.';
+            } finally {
+                submitBtn.disabled = false;
+            }
+        });
+    }
+}
+
+/* --- محرك عرض صفحة المسار المشترك (لأقسام C و C# OOP و Java OOP) --- */
+async function renderTrackContent({ trackKey, title, arTitle, desc, builtinItems }) {
+    const container = document.getElementById('section-content');
+    if (!container) return;
+
+    const api = getApi();
+    state.solvedIds = api.getSolvedIds();
+    state.bookmarkedIds = api.getBookmarkedIds();
+
+    document.title = `${title} | ${arTitle}`;
+    const h1 = document.querySelector('.main-header h1');
+    if (h1) h1.textContent = `${title} — ${arTitle}`;
+    const tagline = document.querySelector('.main-header .tagline');
+    if (tagline) tagline.textContent = desc;
+
+    let sectionSource = 'all';
+    let sectionQuery = '';
+    let combinedForSection = [...builtinItems];
+
+    let toolbar = document.getElementById('section-dynamic-toolbar');
+    if (!toolbar) {
+        toolbar = document.createElement('div');
+        toolbar.id = 'section-dynamic-toolbar';
+        toolbar.className = 'explorer-toolbar section-toolbar';
+        toolbar.innerHTML = `
+            <div class="source-tabs" role="tablist" aria-label="تصفية تحديات المسار حسب المصدر">
+                <button type="button" class="filter-tab active" data-sec-source="all">الكل</button>
+                <button type="button" class="filter-tab" data-sec-source="builtin">الأساسية</button>
+                <button type="button" class="filter-tab" data-sec-source="codeforces">Codeforces</button>
+                <button type="button" class="filter-tab" data-sec-source="codewars">Codewars</button>
+                <button type="button" class="filter-tab" data-sec-source="geeksforgeeks">GeeksforGeeks</button>
+            </div>
+            <div class="search-field">
+                <i class="fas fa-search"></i>
+                <input type="search" id="section-search-input" placeholder="ابحث داخل هذا المسار..." aria-label="بحث داخل المسار" />
+            </div>
+        `;
+        container.parentNode.insertBefore(toolbar, container);
+    }
+
+    function paintSectionItems() {
+        const filtered = combinedForSection.filter((item) => {
+            if (sectionSource !== 'all' && item.source !== sectionSource) return false;
+            if (sectionQuery) {
+                const hay = `${item.title} ${item.description || ''} ${(item.tags || []).join(' ')}`.toLowerCase();
+                if (!hay.includes(sectionQuery)) return false;
+            }
+            return true;
+        });
+
+        container.innerHTML = '';
+        if (filtered.length === 0) {
+            container.innerHTML = "<div class='empty-state'><p>لا توجد تحديات مطابقة في هذا المسار حالياً.</p></div>";
+            return;
+        }
+        filtered.forEach((item, idx) => {
+            const card = createChallengeCard(item);
+            card.style.setProperty('--stagger-idx', String(Math.min(idx, 8)));
+            container.appendChild(card);
+        });
+    }
+
+    toolbar.querySelectorAll('[data-sec-source]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            toolbar.querySelectorAll('[data-sec-source]').forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            sectionSource = btn.dataset.secSource || 'all';
+            paintSectionItems();
+        });
+    });
+
+    const secSearch = toolbar.querySelector('#section-search-input');
+    if (secSearch) {
+        secSearch.addEventListener('input', () => {
+            sectionQuery = secSearch.value.trim().toLowerCase();
+            paintSectionItems();
+        });
+    }
+
+    paintSectionItems();
+
+    try {
+        const live = await api.fetchLiveChallenges({ force: false });
+        const liveForTrack = (live.items || []).filter((item) => item.category === trackKey);
+        const customForTrack = api.getCustomKatas().filter((item) => item.category === trackKey);
+        const seen = new Set();
+        const merged = [];
+        for (const item of [...builtinItems, ...customForTrack, ...liveForTrack]) {
+            if (!seen.has(item.id)) {
+                seen.add(item.id);
+                merged.push(item);
+            }
+        }
+        combinedForSection = merged;
+        paintSectionItems();
+    } catch {
+        // Keep built-in items rendered
+    }
+}
+
+/* --- دعم صفحات لغة C الداخلية (section1.html .. section8.html) --- */
+async function renderSection(sectionIndex) {
+    const container = document.getElementById('section-content');
+    const data = programmingData[sectionIndex];
+    if (!container) return;
+    if (!data) {
+        container.innerHTML = "<div class='error'>البيانات غير متوفرة لهذا القسم حالياً.</div>";
+        return;
+    }
+
+    const api = getApi();
+    const trackKey = TRACK_KEYS[sectionIndex] || 'basics';
+    const trackMeta = TRACK_INFO[sectionIndex];
+    const builtinForTrack = api.normalizeBuiltinSections(programmingData)
+        .filter((item) => item.category === trackKey);
+
+    await renderTrackContent({
+        trackKey,
+        title: data.title,
+        arTitle: trackMeta ? trackMeta.ar : data.title,
+        desc: trackMeta ? trackMeta.desc : '',
+        builtinItems: builtinForTrack
+    });
+}
+
+/* --- دعم صفحات C# و Java OOP الداخلية (track.html?track=...) --- */
+async function renderOopTrackPage(trackKey) {
+    const container = document.getElementById('section-content');
+    if (!container) return;
+
+    const track = getOopTracks().find((t) => t.key === trackKey);
+    if (!track) {
+        container.innerHTML = "<div class='error'>المسار المطلوب غير موجود.</div>";
+        return;
+    }
+
+    const builtinItems = getOopItems().filter((item) => item.category === trackKey);
+    await renderTrackContent({
+        trackKey: track.key,
+        title: track.title,
+        arTitle: track.ar,
+        desc: track.desc,
+        builtinItems
+    });
+}
+
 function toggleTheme() {
-    const body = document.documentElement; // استهداف html لسهولة تغيير data-theme
+    const root = document.documentElement;
     const icon = document.getElementById('theme-icon');
-    
-    if (body.getAttribute('data-theme') === 'dark') {
-        body.removeAttribute('data-theme');
-        icon.className = 'fas fa-moon';
+    if (root.getAttribute('data-theme') === 'dark') {
+        root.removeAttribute('data-theme');
+        if (icon) icon.className = 'fas fa-moon';
         localStorage.setItem('theme', 'light');
     } else {
-        body.setAttribute('data-theme', 'dark');
-        icon.className = 'fas fa-sun';
+        root.setAttribute('data-theme', 'dark');
+        if (icon) icon.className = 'fas fa-sun';
         localStorage.setItem('theme', 'dark');
     }
 }
 
-// التأكد من حفظ تفضيل المستخدم عند إعادة تحميل الصفحة
-window.addEventListener('DOMContentLoaded', () => {
+function applySavedTheme() {
     const savedTheme = localStorage.getItem('theme');
+    const icon = document.getElementById('theme-icon');
     if (savedTheme === 'dark') {
         document.documentElement.setAttribute('data-theme', 'dark');
-        document.getElementById('theme-icon').className = 'fas fa-sun';
+        if (icon) icon.className = 'fas fa-sun';
+    }
+}
+
+/* --- تأثيرات حركية خفيفة بطابع البرمجة والكود --- */
+function initHeroCodeTyping() {
+    const langEl = document.getElementById('hero-code-lang');
+    const typedEl = document.getElementById('hero-code-typed');
+    if (!langEl || !typedEl) return;
+
+    const snippets = [
+        { lang: 'C', code: 'int binarySearch(int a[], int n, int key);' },
+        { lang: 'C#', code: 'public override double CalculateArea() => Math.PI * r * r;' },
+        { lang: 'Java', code: 'public interface Drawable { void render(Canvas c); }' },
+        { lang: 'C', code: 'struct Node { int value; struct Node *next; };' }
+    ];
+
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion) {
+        langEl.textContent = snippets[0].lang;
+        typedEl.innerHTML = highlightLineTokens(snippets[0].code);
+        return;
+    }
+
+    let snippetIdx = 0;
+    let charIdx = 0;
+    let deleting = false;
+
+    function tick() {
+        const current = snippets[snippetIdx];
+        langEl.textContent = current.lang;
+
+        if (!deleting) {
+            charIdx++;
+            typedEl.innerHTML = highlightLineTokens(current.code.slice(0, charIdx));
+            if (charIdx >= current.code.length) {
+                deleting = true;
+                setTimeout(tick, 1800);
+                return;
+            }
+            setTimeout(tick, 34);
+        } else {
+            charIdx -= 2;
+            if (charIdx <= 0) {
+                charIdx = 0;
+                deleting = false;
+                snippetIdx = (snippetIdx + 1) % snippets.length;
+                typedEl.textContent = '';
+                setTimeout(tick, 280);
+                return;
+            }
+            typedEl.innerHTML = highlightLineTokens(current.code.slice(0, charIdx));
+            setTimeout(tick, 18);
+        }
+    }
+
+    tick();
+}
+
+function initAmbientCodeCanvas() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+    }
+    if (document.getElementById('code-ambient-canvas')) return;
+
+    const canvas = document.createElement('canvas');
+    canvas.id = 'code-ambient-canvas';
+    canvas.setAttribute('aria-hidden', 'true');
+    document.body.prepend(canvas);
+
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const tokens = ['{ }', '< />', '=>', '::', ';', '()', '[]', '0x1', '++', '->'];
+    let particles = [];
+    let width = 0;
+    let height = 0;
+
+    function setup() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const count = Math.max(14, Math.min(28, Math.floor(width / 55)));
+        particles = Array.from({ length: count }, (_, idx) => ({
+            x: (width / count) * idx + Math.random() * 40,
+            y: Math.random() * height,
+            speed: 0.18 + Math.random() * 0.28,
+            drift: (Math.random() - 0.5) * 0.12,
+            size: 12 + Math.floor(Math.random() * 5),
+            alpha: 0.06 + Math.random() * 0.06,
+            token: tokens[idx % tokens.length]
+        }));
+    }
+
+    setup();
+    window.addEventListener('resize', setup, { passive: true });
+
+    let lastFrame = 0;
+    function draw(now) {
+        requestAnimationFrame(draw);
+        if (document.hidden || now - lastFrame < 32) return;
+        lastFrame = now;
+
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const rgb = isDark ? '96, 165, 250' : '37, 99, 235';
+
+        ctx.clearRect(0, 0, width, height);
+        for (const p of particles) {
+            p.y -= p.speed;
+            p.x += p.drift;
+            if (p.y < -24) {
+                p.y = height + 24;
+                p.x = Math.random() * width;
+            }
+            if (p.x < -30) p.x = width + 20;
+            if (p.x > width + 30) p.x = -20;
+
+            ctx.font = `500 ${p.size}px "Fira Code", monospace`;
+            ctx.fillStyle = `rgba(${rgb}, ${isDark ? p.alpha * 1.25 : p.alpha})`;
+            ctx.fillText(p.token, p.x, p.y);
+        }
+    }
+
+    requestAnimationFrame(draw);
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    applySavedTheme();
+    initHeroCodeTyping();
+    initAmbientCodeCanvas();
+    if (document.getElementById('challenges-feed')) {
+        bindExplorerEvents();
+        loadAllChallenges({ force: false });
+    } else if (document.getElementById('main-content')) {
+        renderMainMenu();
     }
 });

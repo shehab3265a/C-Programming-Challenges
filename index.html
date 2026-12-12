@@ -4,70 +4,189 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>C Programming Challenges | 120 تحدي برمجي</title>
+    <title>منصة تحديات البرمجة | C و C# و Java OOP</title>
+    <meta name="description" content="منصة تفاعلية متجددة لتعلم وحل تحديات C وC# OOP وJava OOP من Codeforces وCodewars وGeeksforGeeks." />
 
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <button class="theme-switch" onclick="toggleTheme()" title="تبديل الوضع الليلي">
+    <button class="theme-switch" id="theme-toggle-btn" onclick="toggleTheme()" title="تبديل الوضع الليلي" aria-label="تبديل الوضع الليلي">
         <i id="theme-icon" class="fas fa-moon"></i>
     </button>
 
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="index.html" class="brand-wordmark">&lt;/&gt; منصة تحديات الكود</a>
+            <nav class="topbar-nav" aria-label="التنقل الرئيسي">
+                <a href="#tracks-section">المسارات والـ OOP</a>
+                <a href="#explorer-section">مستكشف التحديات</a>
+                <a href="#codewars-import">استيراد Kata</a>
+                <a href="#sources-summary">المصادر الحية</a>
+            </nav>
+            <button type="button" id="refresh-sources-btn" class="primary-action-btn">
+                <i class="fas fa-rotate"></i>
+                <span>تحديث المصادر</span>
+            </button>
+        </div>
+    </header>
+
     <div class="container">
-        <header class="main-header animate__animated animate__fadeIn">
-            <div class="logo">
-                <span class="code-icon">&lt; / &gt;</span>
-                <h1>منصة احتراف لغة C</h1>
-            </div>
-            <p class="tagline">120 تحدي برمجي من الصفر إلى الاحتراف</p>
-
-            <div class="stats-bar">
-                <div class="stat-item">
-                    <span class="stat-value">120</span>
-                    <span class="stat-label">تحدي متاح</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-value">8</span>
-                    <span class="stat-label">أقسام برمجية</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-value">C</span>
-                    <span class="stat-label">لغة البرمجة</span>
+        <section class="hero-panel">
+            <div class="hero-copy">
+                <h1>تحديات C و C# و Java (OOP) في منصة واحدة متجددة</h1>
+                <p class="tagline">
+                    مكتبة موحّدة تجمع مسارات لغة C الأساسية ومسارات البرمجة كائنية التوجه (OOP) الكاملة للغتي C# وJava
+                    مع عرض حلول بنمط VS Code وتحديات حية من Codeforces وCodewars وGeeksforGeeks.
+                </p>
+                <div class="hero-code-ticker" aria-hidden="true">
+                    <span class="hero-code-lang" id="hero-code-lang">C</span>
+                    <code class="hero-code-line"><span id="hero-code-typed"></span><span class="ide-caret"></span></code>
                 </div>
             </div>
-        </header>
-
-        <section class="info-box animate__animated animate__fadeInUp">
-            <p>
-                💡 <strong>طريقة الاستخدام:</strong> اختر القسم المناسب، حاول حل التحدي في المترجم الخاص بك، ثم قارن حلك بالحل النموذجي الجاهز للتشغيل مباشرة.
-            </p>
+            <div class="stats-bar" id="live-stats-bar">
+                <div class="stat-item">
+                    <span class="stat-value tabular-nums" id="stat-total-count">—</span>
+                    <span class="stat-label">إجمالي التحديات</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value tabular-nums" id="stat-sources-count">4</span>
+                    <span class="stat-label">مصادر متصلة</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value tabular-nums" id="stat-solved-count">0</span>
+                    <span class="stat-label">تم حلها محلياً</span>
+                </div>
+            </div>
         </section>
 
-        <main id="main-content">
-            <div class="loading-state" style="text-align: center; padding: 50px">
-                <p>جاري تحميل الأقسام البرمجية...</p>
+        <section id="sources-summary" class="sync-strip" aria-live="polite">
+            <div class="sync-strip-info">
+                <span class="sync-label">حالة المزامنة:</span>
+                <span id="sync-status-text">جاري جلب أحدث التحديات من المصادر...</span>
             </div>
-        </main>
+            <div class="sync-meta tabular-nums" id="sync-last-updated"></div>
+        </section>
+
+        <section id="tracks-section" class="section-block">
+            <div class="section-heading">
+                <div>
+                    <h2>المسارات التعليمية (C · C# OOP · Java OOP)</h2>
+                    <p class="section-sub">اختر اللغة والمسار لفتح صفحته المتخصصة أو تصفية التحديات الحية المرتبطة به.</p>
+                </div>
+                <div class="lang-tabs-bar" role="tablist" aria-label="تصفية المسارات حسب اللغة">
+                    <button type="button" class="lang-tab active" data-track-lang="all">الكل (16)</button>
+                    <button type="button" class="lang-tab" data-track-lang="c">لغة C (8)</button>
+                    <button type="button" class="lang-tab" data-track-lang="csharp">C# OOP (4)</button>
+                    <button type="button" class="lang-tab" data-track-lang="java">Java OOP (4)</button>
+                </div>
+            </div>
+            <main id="main-content" class="tracks-grid">
+                <div class="loading-state">
+                    <p>جاري تحميل المسارات البرمجية...</p>
+                </div>
+            </main>
+        </section>
+
+        <section id="explorer-section" class="section-block">
+            <div class="section-heading">
+                <div>
+                    <h2>مستكشف التحديات الموحد</h2>
+                    <p class="section-sub">ابحث وصفِّ التحديات حسب اللغة والمنصة والمستوى والموضوع البرمجي.</p>
+                </div>
+                <div class="results-counter tabular-nums" id="explorer-count-label">0 تحدي</div>
+            </div>
+
+            <div class="explorer-toolbar">
+                <div class="source-tabs" role="tablist" aria-label="تصفية حسب المصدر">
+                    <button type="button" class="filter-tab active" data-source="all">الكل</button>
+                    <button type="button" class="filter-tab" data-source="builtin">الأساسية و OOP</button>
+                    <button type="button" class="filter-tab" data-source="codeforces">Codeforces</button>
+                    <button type="button" class="filter-tab" data-source="codewars">Codewars</button>
+                    <button type="button" class="filter-tab" data-source="geeksforgeeks">GeeksforGeeks</button>
+                    <button type="button" class="filter-tab" data-source="bookmarked">المحفوظة</button>
+                </div>
+
+                <div class="filter-controls-row">
+                    <div class="search-field">
+                        <i class="fas fa-search"></i>
+                        <input type="search" id="challenge-search-input" placeholder="ابحث بالعنوان أو الوسم (مثل: inheritance, interface, pointer)..." aria-label="بحث في التحديات" />
+                    </div>
+
+                    <select id="language-filter-select" class="select-control" aria-label="تصفية حسب لغة البرمجة">
+                        <option value="all">كل اللغات (C / C# / Java)</option>
+                        <option value="c">لغة C</option>
+                        <option value="csharp">لغة C# (OOP)</option>
+                        <option value="java">لغة Java (OOP)</option>
+                    </select>
+
+                    <select id="category-filter-select" class="select-control" aria-label="تصفية حسب المسار">
+                        <option value="all">كل المسارات</option>
+                        <optgroup label="مسارات لغة C">
+                            <option value="basics">1. الأساسيات (C)</option>
+                            <option value="conditions">2. الجمل الشرطية (C)</option>
+                            <option value="loops">3. الحلقات التكرارية (C)</option>
+                            <option value="functions">4. الدوال والاستدعاء الذاتي (C)</option>
+                            <option value="arrays">5. المصفوفات (C)</option>
+                            <option value="strings">6. النصوص (C)</option>
+                            <option value="pointers">7. المؤشرات والتركيبات (C)</option>
+                            <option value="algorithms">8. البحث والترتيب (C)</option>
+                        </optgroup>
+                        <optgroup label="مسارات C# OOP">
+                            <option value="csharp-oop-classes">1. C# Classes & Constructors</option>
+                            <option value="csharp-oop-encapsulation">2. C# Encapsulation & Properties</option>
+                            <option value="csharp-oop-inheritance">3. C# Inheritance & Polymorphism</option>
+                            <option value="csharp-oop-abstraction">4. C# Abstraction & Interfaces</option>
+                        </optgroup>
+                        <optgroup label="مسارات Java OOP">
+                            <option value="java-oop-classes">1. Java Classes & Constructors</option>
+                            <option value="java-oop-encapsulation">2. Java Encapsulation & Immutability</option>
+                            <option value="java-oop-inheritance">3. Java Inheritance & Polymorphism</option>
+                            <option value="java-oop-abstraction">4. Java Abstraction & Interfaces</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="difficulty-group" role="group" aria-label="تصفية حسب المستوى">
+                    <button type="button" class="diff-tab active" data-difficulty="all">كل المستويات</button>
+                    <button type="button" class="diff-tab" data-difficulty="easy">سهل</button>
+                    <button type="button" class="diff-tab" data-difficulty="medium">متوسط</button>
+                    <button type="button" class="diff-tab" data-difficulty="hard">صعب</button>
+                </div>
+            </div>
+
+            <div id="codewars-import" class="kata-import-bar">
+                <form id="kata-import-form" class="kata-import-form">
+                    <label for="kata-slug-input">جلب تحدي Codewars مباشر بالمعرف (Slug):</label>
+                    <div class="kata-input-group">
+                        <input type="text" id="kata-slug-input" placeholder="مثال: valid-braces أو object-oriented-piracy" autocomplete="off" />
+                        <button type="submit" id="kata-import-submit" class="secondary-action-btn">جلب التحدي</button>
+                    </div>
+                    <span id="kata-import-feedback" class="kata-feedback" aria-live="polite"></span>
+                </form>
+            </div>
+
+            <div id="challenges-feed" class="questions-grid">
+                <div class="loading-state">
+                    <p>جاري تحميل التحديات من المصادر...</p>
+                </div>
+            </div>
+
+            <div id="load-more-container" class="load-more-wrap" style="display: none;">
+                <button type="button" id="load-more-btn" class="secondary-action-btn">عرض المزيد من التحديات</button>
+            </div>
+        </section>
 
         <footer class="main-footer">
-            <p>تم تطوير المنصة لتدريب مبرمجي المستقبل على لغة <span>C</span></p>
-            <p>&copy; 2026 جميع الحقوق محفوظة</p>
+            <p>منصة تدريب المبرمجين على C و C# و Java OOP &copy; 2026</p>
         </footer>
     </div>
 
+    <script src="api-sources.js"></script>
+    <script src="oop-challenges.js"></script>
     <script src="script.js"></script>
-    <script>
-        // استدعاء القائمة الرئيسية عند تحميل الصفحة
-        window.onload = () => {
-            if (typeof renderMainMenu === "function") {
-                renderMainMenu();
-            }
-        };
-    </script>
 </body>
+
 </html>

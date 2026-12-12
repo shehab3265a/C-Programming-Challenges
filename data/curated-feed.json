@@ -1,0 +1,2338 @@
+{
+  "items": [
+    {
+      "id": "cf-282-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "basics",
+      "title": "282A: Bit++",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 394,972 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/282/A",
+      "solution": null,
+      "solvedCount": 394972,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-158-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "basics",
+      "title": "158A: Next Round",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 352,666 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/158/A",
+      "solution": null,
+      "solvedCount": 352666,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-263-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "arrays",
+      "title": "263A: Beautiful Matrix",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 347,518 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/263/A",
+      "solution": null,
+      "solvedCount": 347518,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-112-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "strings",
+      "title": "112A: Petya and Strings",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 312,176 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/112/A",
+      "solution": null,
+      "solvedCount": 312176,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-236-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "strings",
+      "title": "236A: Boy or Girl",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 307,798 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "brute force",
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/236/A",
+      "solution": null,
+      "solvedCount": 307798,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-339-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "strings",
+      "title": "339A: Helpful Maths",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 300,804 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/339/A",
+      "solution": null,
+      "solvedCount": 300804,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-281-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "strings",
+      "title": "281A: Word Capitalization",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 294,078 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/281/A",
+      "solution": null,
+      "solvedCount": 294078,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-791-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "basics",
+      "title": "791A: Bear and Big Brother",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 282,389 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/791/A",
+      "solution": null,
+      "solvedCount": 282389,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-266-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "basics",
+      "title": "266A: Stones on the Table",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 266,220 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/266/A",
+      "solution": null,
+      "solvedCount": 266220,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-546-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "loops",
+      "title": "546A: Soldier and Bananas",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 258,369 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/546/A",
+      "solution": null,
+      "solvedCount": 258369,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-59-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "strings",
+      "title": "59A: Word",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 248,317 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 800",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/59/A",
+      "solution": null,
+      "solvedCount": 248317,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-118-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "strings",
+      "title": "118A: String Task",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1000، تم حلها بواسطة 246,671 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "easy",
+      "difficultyLabel": "Rating 1000",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/118/A",
+      "solution": null,
+      "solvedCount": 246671,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-4-C",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "pointers",
+      "title": "4C: Registration System",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1300، تم حلها بواسطة 120,200 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1300",
+      "tags": [
+        "data structures",
+        "hashing",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/4/C",
+      "solution": null,
+      "solvedCount": 120200,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-158-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "158B: Taxi",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 111,329 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1100",
+      "tags": [
+        "*special",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/158/B",
+      "solution": null,
+      "solvedCount": 111329,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-230-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "230B: T-primes",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1300، تم حلها بواسطة 104,799 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1300",
+      "tags": [
+        "binary search",
+        "implementation",
+        "math",
+        "number theory"
+      ],
+      "url": "https://codeforces.com/problemset/problem/230/B",
+      "solution": null,
+      "solvedCount": 104799,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-706-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "706B: Interesting drink",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 96,654 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1100",
+      "tags": [
+        "binary search",
+        "dp",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/706/B",
+      "solution": null,
+      "solvedCount": 96654,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-492-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "492B: Vanya and Lanterns",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 96,525 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1200",
+      "tags": [
+        "binary search",
+        "implementation",
+        "math",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/492/B",
+      "solution": null,
+      "solvedCount": 96525,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-279-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "pointers",
+      "title": "279B: Books",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1400، تم حلها بواسطة 83,933 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1400",
+      "tags": [
+        "binary search",
+        "brute force",
+        "implementation",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/279/B",
+      "solution": null,
+      "solvedCount": 83933,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-466-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "basics",
+      "title": "466A: Cheap Travel",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 81,573 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1200",
+      "tags": [
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/466/A",
+      "solution": null,
+      "solvedCount": 81573,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-514-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "514A: Chewbaсca and Number",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 77,014 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1200",
+      "tags": [
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/514/A",
+      "solution": null,
+      "solvedCount": 77014,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-474-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "474B: Worms",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 70,938 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1200",
+      "tags": [
+        "binary search",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/474/B",
+      "solution": null,
+      "solvedCount": 70938,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-520-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "520B: Two Buttons",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1400، تم حلها بواسطة 68,517 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1400",
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/520/B",
+      "solution": null,
+      "solvedCount": 68517,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-433-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "433B: Kuriyama Mirai's Stones",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 61,222 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1200",
+      "tags": [
+        "dp",
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/433/B",
+      "solution": null,
+      "solvedCount": 61222,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-313-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "313B: Ilya and Queries",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 60,245 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "medium",
+      "difficultyLabel": "Rating 1100",
+      "tags": [
+        "dp",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/313/B",
+      "solution": null,
+      "solvedCount": 60245,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-550-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "strings",
+      "title": "550A: Two Substrings",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 45,693 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1500",
+      "tags": [
+        "brute force",
+        "dp",
+        "greedy",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/550/A",
+      "solution": null,
+      "solvedCount": 45693,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-276-C",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "pointers",
+      "title": "276C: Little Girl and Maximum Sum",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 45,562 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1500",
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings"
+      ],
+      "url": "https://codeforces.com/problemset/problem/276/C",
+      "solution": null,
+      "solvedCount": 45562,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-2-A",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "basics",
+      "title": "2A: Winner",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 33,071 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1500",
+      "tags": [
+        "hashing",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/2/A",
+      "solution": null,
+      "solvedCount": 33071,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-431-C",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "pointers",
+      "title": "431C: k-Tree",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1600، تم حلها بواسطة 31,593 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1600",
+      "tags": [
+        "dp",
+        "implementation",
+        "trees"
+      ],
+      "url": "https://codeforces.com/problemset/problem/431/C",
+      "solution": null,
+      "solvedCount": 31593,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-1-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "basics",
+      "title": "1B: Spreadsheet",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1600، تم حلها بواسطة 27,854 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1600",
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1/B",
+      "solution": null,
+      "solvedCount": 27854,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-702-C",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "pointers",
+      "title": "702C: Cellular Network",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 25,944 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1500",
+      "tags": [
+        "binary search",
+        "implementation",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/702/C",
+      "solution": null,
+      "solvedCount": 25944,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-165-B",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "algorithms",
+      "title": "165B: Burning Midnight Oil",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 25,736 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1500",
+      "tags": [
+        "binary search",
+        "implementation"
+      ],
+      "url": "https://codeforces.com/problemset/problem/165/B",
+      "solution": null,
+      "solvedCount": 25736,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cf-1352-E",
+      "source": "codeforces",
+      "sourceLabel": "Codeforces",
+      "language": "multi",
+      "languages": [
+        "c",
+        "csharp",
+        "java"
+      ],
+      "category": "pointers",
+      "title": "1352E: Special Elements",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 25,130 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "difficulty": "hard",
+      "difficultyLabel": "Rating 1500",
+      "tags": [
+        "brute force",
+        "implementation",
+        "two pointers"
+      ],
+      "url": "https://codeforces.com/problemset/problem/1352/E",
+      "solution": null,
+      "solvedCount": 25130,
+      "updatedAt": "2026-12-12T18:44:40.088Z"
+    },
+    {
+      "id": "cw-multiply",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "basics",
+      "title": "Multiply",
+      "description": "This code does not execute properly. Try to figure out why.",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Debugging",
+        "Fundamentals",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/50654ddff44f800200000004",
+      "solution": null,
+      "solvedCount": 5575016,
+      "updatedAt": "2026-12-12T18:44:40.123Z"
+    },
+    {
+      "id": "cw-even-or-odd",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "basics",
+      "title": "Even or Odd",
+      "description": "if-not:sql,shell Create a function that takes an integer as an argument and returns \"Even\" for even numbers or \"Odd\" for odd numbers. if:sql You will be given a table numbers , with one column number . Return a dataset…",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Mathematics",
+        "Fundamentals",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/53da3dbb4a5168369a0000fe",
+      "solution": null,
+      "solvedCount": 624859,
+      "updatedAt": "2026-12-12T18:44:40.167Z"
+    },
+    {
+      "id": "cw-sum-of-positive",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "c",
+        "java"
+      ],
+      "category": "arrays",
+      "title": "Sum of positive",
+      "description": "Task You get an array of numbers, return the sum of all of the positives ones. Example - [1, -4, 7, 12] = $ 1 + 7 + 12 = 20 $ Note If there is nothing to sum, the sum is default to 0 .",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Arrays",
+        "Fundamentals",
+        "C#",
+        "C"
+      ],
+      "url": "https://www.codewars.com/kata/5715eaedb436cf5606000381",
+      "solution": null,
+      "solvedCount": 368970,
+      "updatedAt": "2026-12-12T18:44:40.126Z"
+    },
+    {
+      "id": "cw-reversed-strings",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Reversed Strings",
+      "description": "Complete the solution so that it reverses the string passed into it.",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Strings",
+        "Fundamentals",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/5168bb5dfe9a00b126000018",
+      "solution": null,
+      "solvedCount": 427041,
+      "updatedAt": "2026-12-12T18:44:40.123Z"
+    },
+    {
+      "id": "cw-convert-a-number-to-a-string",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Convert a Number to a String!",
+      "description": "We need a function that can transform a number (integer) into a string. What ways of achieving this do you know? Examples (input -- output): if:riscv RISC-V: The function signature is: Convert the input number n to a st…",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Strings",
+        "Fundamentals",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/5265326f5fda8eb1160004c8",
+      "solution": null,
+      "solvedCount": 444235,
+      "updatedAt": "2026-12-12T18:44:40.202Z"
+    },
+    {
+      "id": "cw-find-the-smallest-integer-in-the-array",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "arrays",
+      "title": "Find the smallest integer in the array",
+      "description": "Given an array of integers your solution should find the smallest integer. For example: - Given [34, 15, 88, 2] your solution will return 2 - Given [34, -345, -1, 100] your solution will return -345 You can assume, for…",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Fundamentals",
+        "Java",
+        "C#",
+        "C"
+      ],
+      "url": "https://www.codewars.com/kata/55a2d7ebe362935a210000b2",
+      "solution": null,
+      "solvedCount": 330412,
+      "updatedAt": "2026-12-12T18:44:40.157Z"
+    },
+    {
+      "id": "cw-counting-sheep-dot-dot-dot",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "arrays",
+      "title": "Counting sheep...",
+      "description": "Consider an array/list of sheep where some sheep may be missing from their place. We need a function that counts the number of sheep present in the array (true means present). For example, The correct answer would be 17…",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Arrays",
+        "Fundamentals",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/54edbc7200b811e956000556",
+      "solution": null,
+      "solvedCount": 315780,
+      "updatedAt": "2026-12-12T18:44:40.123Z"
+    },
+    {
+      "id": "cw-abbreviate-a-two-word-name",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Abbreviate a Two Word Name",
+      "description": "Write a function to convert a name into initials. This kata strictly takes two words with one space in between them. The output should be two capital letters with a dot separating them. It should look like this: Sam Har…",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Strings",
+        "Fundamentals",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3",
+      "solution": null,
+      "solvedCount": 212889,
+      "updatedAt": "2026-12-12T18:44:40.123Z"
+    },
+    {
+      "id": "cw-vowel-count",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Vowel Count",
+      "description": "Return the number (count) of vowels in the given string. We will consider a , e , i , o , u as vowels for this Kata (but not y ). The input string will only consist of lower case letters and/or spaces.",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Strings",
+        "Fundamentals",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/54ff3102c1bad923760001f3",
+      "solution": null,
+      "solvedCount": 478516,
+      "updatedAt": "2026-12-12T18:44:40.241Z"
+    },
+    {
+      "id": "cw-disemvowel-trolls",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Disemvowel Trolls",
+      "description": "Trolls are attacking your comment section! A common way to deal with this situation is to remove all of the vowels from the trolls' comments, neutralizing the threat. Your task is to write a function that takes a string…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Strings",
+        "Regular Expressions",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/52fba66badcd10859f00097e",
+      "solution": null,
+      "solvedCount": 415387,
+      "updatedAt": "2026-12-12T18:44:40.167Z"
+    },
+    {
+      "id": "cw-square-every-digit",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "loops",
+      "title": "Square Every Digit",
+      "description": "Welcome. In this kata, you are asked to square every digit of a number and concatenate them. For example, if we run 9119 through the function, 811181 will come out, because 9 2 is 81 and 1 2 is 1. (81-1-1-81) Example 2:…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Mathematics",
+        "Fundamentals",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/546e2562b03326a88e000020",
+      "solution": null,
+      "solvedCount": 364045,
+      "updatedAt": "2026-12-12T18:44:40.186Z"
+    },
+    {
+      "id": "cw-highest-and-lowest",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Highest and Lowest",
+      "description": "In this little assignment you are given a string of space separated numbers, and have to return the highest and lowest number. Examples Notes - All numbers are valid Int32 , no need to validate them. - There will always…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Fundamentals",
+        "Strings",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/554b4ac871d6813a03000035",
+      "solution": null,
+      "solvedCount": 344979,
+      "updatedAt": "2026-12-12T18:44:40.194Z"
+    },
+    {
+      "id": "cw-descending-order",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "basics",
+      "title": "Descending Order",
+      "description": "Your task is to make a function that can take any non-negative integer as an argument and return it with its digits in descending order. Essentially, rearrange the digits to create the highest possible number. Examples:…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Fundamentals",
+        "C#",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.codewars.com/kata/5467e4d82edf8bbf40000155",
+      "solution": null,
+      "solvedCount": 326306,
+      "updatedAt": "2026-12-12T18:44:40.143Z"
+    },
+    {
+      "id": "cw-youre-a-square",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "basics",
+      "title": "You're a square!",
+      "description": "A square of squares You like building blocks. You especially like building blocks that are squares. And what you even like more, is to arrange them into a square of square building blocks! However, sometimes, you can't…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Fundamentals",
+        "Mathematics",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/54c27a33fb7da0db0100040e",
+      "solution": null,
+      "solvedCount": 316204,
+      "updatedAt": "2026-12-12T18:44:40.214Z"
+    },
+    {
+      "id": "cw-isograms",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Isograms",
+      "description": "An isogram is a word that has no repeating letters, consecutive or non-consecutive. Implement a function that determines whether a string that contains only letters is an isogram. Assume the empty string is an isogram.…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Strings",
+        "Fundamentals",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/54ba84be607a92aa900000f1",
+      "solution": null,
+      "solvedCount": 294909,
+      "updatedAt": "2026-12-12T18:44:40.186Z"
+    },
+    {
+      "id": "cw-exes-and-ohs",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "basics",
+      "title": "Exes and Ohs",
+      "description": "Check to see if a string has the same amount of 'x's and 'o's. The method must return a boolean and be case insensitive. The string can contain any char. Examples input/output:",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Fundamentals",
+        "C#",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.codewars.com/kata/55908aad6620c066bc00002a",
+      "solution": null,
+      "solvedCount": 291920,
+      "updatedAt": "2026-12-12T18:44:40.125Z"
+    },
+    {
+      "id": "cw-credit-card-mask",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Credit Card Mask",
+      "description": "Usually when you buy something, you're asked whether your credit card number, phone number or answer to your most secret question is still correct. However, since someone could look over your shoulder, you don't want th…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Strings",
+        "Algorithms",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/5412509bd436bd33920011bc",
+      "solution": null,
+      "solvedCount": 215568,
+      "updatedAt": "2026-12-12T18:44:40.182Z"
+    },
+    {
+      "id": "cw-sum-of-two-lowest-positive-integers",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "c",
+        "java"
+      ],
+      "category": "arrays",
+      "title": "Sum of two lowest positive integers",
+      "description": "Create a function that returns the sum of the two lowest positive numbers given an array of minimum 4 positive integers. No floats or non-positive integers will be passed. For example, when an array is passed like [19,…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Arrays",
+        "Fundamentals",
+        "C#",
+        "C"
+      ],
+      "url": "https://www.codewars.com/kata/558fc85d8fd1938afb000014",
+      "solution": null,
+      "solvedCount": 263228,
+      "updatedAt": "2026-12-12T18:44:40.216Z"
+    },
+    {
+      "id": "cw-binary-addition",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "c",
+        "java"
+      ],
+      "category": "basics",
+      "title": "Binary Addition",
+      "description": "Implement a function that adds two numbers together and returns their sum in binary. The conversion can be done before, or after the addition. The binary number returned should be a string. Examples:(Input1, Input2 -- O…",
+      "difficulty": "easy",
+      "difficultyLabel": "7 kyu",
+      "tags": [
+        "Binary",
+        "Fundamentals",
+        "C#",
+        "C"
+      ],
+      "url": "https://www.codewars.com/kata/551f37452ff852b7bd000139",
+      "solution": null,
+      "solvedCount": 209569,
+      "updatedAt": "2026-12-12T18:44:40.186Z"
+    },
+    {
+      "id": "cw-is-a-number-prime",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java",
+        "c"
+      ],
+      "category": "algorithms",
+      "title": "Is a number prime?",
+      "description": "Define a function that takes an integer argument and returns a logical value true or false depending on if the integer is a prime. Per Wikipedia, a prime number ( or a prime ) is a natural number greater than 1 that has…",
+      "difficulty": "medium",
+      "difficultyLabel": "6 kyu",
+      "tags": [
+        "Mathematics",
+        "Algorithms",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/5262119038c0985a5b00029f",
+      "solution": null,
+      "solvedCount": 125636,
+      "updatedAt": "2026-12-12T18:44:40.193Z"
+    },
+    {
+      "id": "cw-array-dot-diff",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "c",
+        "java"
+      ],
+      "category": "arrays",
+      "title": "Array.diff",
+      "description": "Implement a function that computes the difference between two lists. The function should remove all occurrences of elements from the first list ( a ) that are present in the second list ( b ). The order of elements in t…",
+      "difficulty": "medium",
+      "difficultyLabel": "6 kyu",
+      "tags": [
+        "Arrays",
+        "Fundamentals",
+        "C#",
+        "C"
+      ],
+      "url": "https://www.codewars.com/kata/523f5d21c841566fde000009",
+      "solution": null,
+      "solvedCount": 335032,
+      "updatedAt": "2026-12-12T18:44:40.284Z"
+    },
+    {
+      "id": "cw-stop-gninnips-my-sdrow",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp",
+        "c"
+      ],
+      "category": "strings",
+      "title": "Stop gninnipS My sdroW!",
+      "description": "Write a function that takes in a string of one or more words, and returns the same string, but with all words that have five or more letters reversed (just like the name of this kata). Strings passed in will consist of…",
+      "difficulty": "medium",
+      "difficultyLabel": "6 kyu",
+      "tags": [
+        "Strings",
+        "Algorithms",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/5264d2b162488dc400000001",
+      "solution": null,
+      "solvedCount": 323203,
+      "updatedAt": "2026-12-12T18:44:40.299Z"
+    },
+    {
+      "id": "cw-playing-with-cubes-i",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "csharp",
+        "java"
+      ],
+      "category": "csharp-oop-classes",
+      "title": "Playing with cubes I",
+      "description": "Create a public class called Cube without a constructor which gets one single private integer variable Side , a getter GetSide() and a setter SetSide(int num) method for this property. Actually, getter and setter method…",
+      "difficulty": "easy",
+      "difficultyLabel": "8 kyu",
+      "tags": [
+        "Mathematics",
+        "Fundamentals",
+        "C#",
+        "Java"
+      ],
+      "url": "https://www.codewars.com/kata/55c0a79e20be94c91400014b",
+      "solution": null,
+      "solvedCount": 9683,
+      "updatedAt": "2026-12-12T18:44:40.217Z"
+    },
+    {
+      "id": "cw-classic-hello-world",
+      "source": "codewars",
+      "sourceLabel": "Codewars (Katas)",
+      "language": "multi",
+      "languages": [
+        "java",
+        "csharp"
+      ],
+      "category": "java-oop-classes",
+      "title": "Classic Hello World",
+      "description": "You are given a method called main , make it print the line Hello World! , (yes, that includes a new line character at the end) and don't return anything Note that for some languages, the function main is the entry poin…",
+      "difficulty": "medium",
+      "difficultyLabel": "Kata",
+      "tags": [
+        "Fundamentals",
+        "Object-oriented Programming",
+        "Java",
+        "C#"
+      ],
+      "url": "https://www.codewars.com/kata/57036f007fd72e3b77000023",
+      "solution": null,
+      "solvedCount": 20982,
+      "updatedAt": "2026-12-12T18:44:40.233Z"
+    },
+    {
+      "id": "gfg-c-878842",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "conditions",
+      "title": "If Statement (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 50.29%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "python-conditionals",
+        "CPP",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/the-if-statement--113256/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-878746",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "loops",
+      "title": "Last Digit of Number (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 49.19%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/last-digit-of-a-number--145429/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-712055",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Print GFG n times (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 75.76%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/print-gfg-n-times/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-878743",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Bitwise Operators (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 58.5%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/bitwise-operators-1597314674--135255/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-700766",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Print with New Line (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 69.85%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/the-new-line/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-878871",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Even Odd Game (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 66.91%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Easy",
+      "tags": [
+        "CPP",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/even-odd-game--153136/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-878741",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Logical Operators (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 50.45%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "Java",
+        "CPP",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/logical-operators-1605596247--132814/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-878742",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "loops",
+      "title": "Evaluate Formulae (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 56.97%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "python-operators",
+        "CPP",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/evaluate-formulae--133849/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-700790",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Learning Macros (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 87.3%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Easy",
+      "tags": [
+        "CPP",
+        "C",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/learning-macros/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-706180",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Global Variable (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 77.09%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Easy",
+      "tags": [
+        "CPP",
+        "python",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/global-variable--141631/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-703794",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "loops",
+      "title": "For Loop (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 48.16%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "Java",
+        "CPP",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/java-loops-set-11726/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-706212",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "loops",
+      "title": "Scientific Format (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 58.44%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Easy",
+      "tags": [
+        "CPP",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/scientific-format--141631/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-878016",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "loops",
+      "title": "Do While Loop (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 58.63%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/do-while-loop/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-c-706047",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "Union in C and C++ (C)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 77.53%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "C",
+        "C"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/implement-union--141631/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-700765",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Start Coding (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 82.18%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/start-coding-1/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-704010",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "conditions",
+      "title": "The FizzBuzz Program (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 38.6%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Easy",
+      "tags": [
+        "python-conditionals",
+        "CPP",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/the-fizzbuzz-program/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-880511",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Taking Input (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 55.81%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/taking-input/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-704474",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "java-oop-classes",
+      "title": "While Loop (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 64.58%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "python-loops",
+        "CPP",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/while-loop/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-703776",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "conditions",
+      "title": "Decision Making (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 60.12%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "Java",
+        "CPP",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/decision-making/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-705361",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Solid Right Angle Triangle Pattern (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 59.46%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Easy",
+      "tags": [
+        "CPP",
+        "Java",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/right-angle-triangle-1605685807/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-878842",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "conditions",
+      "title": "If Statement (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 50.29%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "python-conditionals",
+        "CPP",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/the-if-statement--113256/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-700796",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Learn to Comment (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 87.99%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "Java",
+        "CPP",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/learn-to-comment/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-704102",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Swap Two Numbers (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 66.55%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/swap-the-numbers/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-704125",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Arithmetic Operators (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 61.86%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "Operators",
+        "CPP",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/arithmetic-operators/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-705513",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "conditions",
+      "title": "Switch Statement (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 39.92%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/switch-statement/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-878746",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "loops",
+      "title": "Last Digit of Number (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 49.19%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/last-digit-of-a-number--145429/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-712055",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Print GFG n times (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 75.76%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "CPP",
+        "Java",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/print-gfg-n-times/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-java-704101",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "category": "basics",
+      "title": "Print With Separator (Java)",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة Java (نسبة الدقة 50.04%، عدد المحاولات —).",
+      "difficulty": "easy",
+      "difficultyLabel": "Basic",
+      "tags": [
+        "python-io",
+        "CPP",
+        "Java"
+      ],
+      "url": "https://www.geeksforgeeks.org/problems/print-with-separator/1",
+      "solution": null,
+      "solvedCount": 0,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-print-your-own-name",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "C Program: Print Your Own Name",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "easy",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "basics"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-print-your-own-name/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-add-two-integers",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "C Program: Add Two Integers",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "easy",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "basics"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-add-two-integers/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-check-whether-a-number-is-prime-or-not",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "functions",
+      "title": "C Program: Check Whether A Number Is Prime Or Not",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "medium",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "functions"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-check-whether-a-number-is-prime-or-not/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-multiply-two-floating-point-numbers",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "C Program: Multiply Two Floating Point Numbers",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "easy",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "basics"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-multiply-two-floating-point-numbers/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-swap-two-numbers",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "C Program: Swap Two Numbers",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "easy",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "basics"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-swap-two-numbers/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-convert-fahrenheit-to-celsius",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "C Program: Convert Fahrenheit To Celsius",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "easy",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "basics"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-convert-fahrenheit-to-celsius/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-find-the-size-of-int-float-double-and-char",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "strings",
+      "title": "C Program: Find The Size Of Int Float Double And Char",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "medium",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "strings"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-find-the-size-of-int-float-double-and-char/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-add-two-complex-numbers",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "C Program: Add Two Complex Numbers",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "easy",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "basics"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-add-two-complex-numbers/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-print-prime-numbers-from-1-to-n",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "functions",
+      "title": "C Program: Print Prime Numbers From 1 To N",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "medium",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "functions"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-print-prime-numbers-from-1-to-n/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-for-simple-interest",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "loops",
+      "title": "C Program: For Simple Interest",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "medium",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "loops"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-for-simple-interest/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-for-compound-interest",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "loops",
+      "title": "C Program: For Compound Interest",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "medium",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "loops"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-for-compound-interest/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    },
+    {
+      "id": "gfg-ex-c-program-to-find-area-and-perimeter-of-rectangle",
+      "source": "geeksforgeeks",
+      "sourceLabel": "GeeksforGeeks",
+      "language": "c",
+      "languages": [
+        "c"
+      ],
+      "category": "basics",
+      "title": "C Program: Find Area And Perimeter Of Rectangle",
+      "description": "مثال وتمرين مشروح خطوة بخطوة بلغة C من موسوعة GeeksforGeeks.",
+      "difficulty": "easy",
+      "difficultyLabel": "Example + Code",
+      "tags": [
+        "GeeksforGeeks",
+        "C",
+        "basics"
+      ],
+      "url": "https://www.geeksforgeeks.org/c/c-program-to-find-area-and-perimeter-of-rectangle/",
+      "solution": null,
+      "updatedAt": "2026-12-12T18:44:39.873Z"
+    }
+  ],
+  "sourcesStatus": {
+    "codeforces": {
+      "ok": true,
+      "count": 32,
+      "mode": "live"
+    },
+    "codewars": {
+      "ok": true,
+      "count": 24,
+      "mode": "live"
+    },
+    "geeksforgeeks": {
+      "ok": true,
+      "count": 40,
+      "mode": "live"
+    }
+  },
+  "lastUpdated": "2026-12-12T18:44:40.299Z"
+}
