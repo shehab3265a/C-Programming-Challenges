@@ -22,7 +22,8 @@ const PUBLIC_FILES = [
   'script.js',
   'api-sources.js',
   'oop-challenges.js',
-  'data/curated-feed.json'
+  'data/curated-feed.json',
+  'robots.txt'
 ];
 
 async function build() {

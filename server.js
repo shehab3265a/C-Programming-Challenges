@@ -103,6 +103,21 @@ app.get('/api/challenge-detail', async (req, res) => {
   }
 });
 
+app.get('/sitemap.xml', (req, res) => {
+  const rawHost = String(req.get('x-forwarded-host') || req.get('host') || 'localhost:3000').replace(/[^a-z0-9.:-]/gi, '');
+  const proto = req.get('x-forwarded-proto') === 'https' || req.secure ? 'https' : 'http';
+  const base = `${proto}://${rawHost}`;
+  const urls = [
+    `${base}/`,
+    ...Array.from({ length: 8 }, (_, i) => `${base}/section${i + 1}.html`),
+    ...TRACKS.filter((t) => t.language !== 'c').map((t) => `${base}/track.html?track=${encodeURIComponent(t.key)}`)
+  ];
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map((u) => `  <url><loc>${u.replace(/&/g, '&amp;')}</loc><changefreq>daily</changefreq></url>`)
+    .join('\n')}\n</urlset>`;
+  res.type('application/xml').send(xml);
+});
+
 app.use(express.static(__dirname));
 
 app.get('/', (req, res) => {
