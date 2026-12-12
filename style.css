@@ -91,6 +91,12 @@ body {
     text-decoration: none;
     white-space: nowrap;
     flex-shrink: 0;
+    transition: color 0.16s ease, transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brand-wordmark:hover {
+    color: var(--primary-glow);
+    transform: translateY(-1px);
 }
 
 .topbar-nav {
@@ -108,12 +114,13 @@ body {
     flex-shrink: 0;
     padding: 4px 0;
     border-bottom: 2px solid transparent;
-    transition: color 0.16s ease, border-color 0.16s ease;
+    transition: color 0.16s ease, border-color 0.16s ease, transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .topbar-nav a:hover {
     color: var(--text-main);
     border-bottom-color: var(--primary-glow);
+    transform: translateY(-1px);
 }
 
 .primary-action-btn,
@@ -136,24 +143,29 @@ body {
     white-space: nowrap;
     flex-shrink: 0;
     min-height: 42px;
-    transition: background-color 0.16s ease, transform 0.16s ease;
+    transition: background-color 0.16s ease, transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.16s ease;
 }
 
 .primary-action-btn:hover,
 .start-btn:hover,
 .back-btn:hover {
     background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(37, 99, 235, 0.22);
 }
 
 .primary-action-btn:active,
 .start-btn:active,
 .back-btn:active {
-    transform: scale(0.98);
+    transform: translateY(0) scale(0.98);
+    box-shadow: none;
 }
 
 .primary-action-btn:disabled {
     opacity: 0.65;
     cursor: wait;
+    transform: none;
+    box-shadow: none;
 }
 
 .secondary-action-btn {
@@ -173,11 +185,16 @@ body {
     white-space: nowrap;
     min-height: 42px;
     text-decoration: none;
-    transition: border-color 0.16s ease, background-color 0.16s ease;
+    transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .secondary-action-btn:hover {
     border-color: var(--primary-glow);
+    transform: translateY(-1.5px);
+}
+
+.secondary-action-btn:active {
+    transform: scale(0.98);
 }
 
 /* --- الحاوية الرئيسية --- */
@@ -267,6 +284,12 @@ body {
     border-radius: 12px;
     border: 1px solid var(--border-color);
     text-align: center;
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary-glow);
 }
 
 .stat-value {
@@ -275,6 +298,11 @@ body {
     font-weight: 800;
     color: var(--primary-glow);
     line-height: 1.2;
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stat-item:hover .stat-value {
+    transform: scale(1.04);
 }
 
 .stat-label {
@@ -365,12 +393,13 @@ body {
     gap: 16px;
     animation: cardCodeEnter 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
     animation-delay: calc(var(--stagger-idx, 0) * 24ms);
-    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s ease;
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
 .section-card:hover {
     transform: translateY(-3px);
     border-color: var(--primary-glow);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
 }
 
 .section-card:hover .track-icon {
@@ -464,12 +493,13 @@ body {
     cursor: pointer;
     white-space: nowrap;
     min-height: 38px;
-    transition: background-color 0.15s ease, color 0.15s ease;
+    transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .filter-tab:hover,
 .diff-tab:hover {
     color: var(--text-main);
+    transform: translateY(-1px);
 }
 
 .filter-tab.active,
@@ -502,11 +532,12 @@ body {
     cursor: pointer;
     white-space: nowrap;
     min-height: 38px;
-    transition: background-color 0.15s ease, color 0.15s ease;
+    transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .lang-tab:hover {
     color: var(--text-main);
+    transform: translateY(-1px);
 }
 
 .filter-controls-row {
@@ -632,11 +663,13 @@ body {
     gap: 12px;
     animation: cardCodeEnter 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
     animation-delay: calc(var(--stagger-idx, 0) * 22ms);
-    transition: border-color 0.18s ease, transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: border-color 0.18s ease, transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease;
 }
 
 .question-card:hover {
     border-color: var(--primary-glow);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.07);
 }
 
 .q-meta-line {
@@ -712,11 +745,18 @@ body {
     align-items: center;
     gap: 8px;
     min-height: 40px;
-    transition: background-color 0.16s ease;
+    transition: background-color 0.16s ease, transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.16s ease;
 }
 
 .show-ans-btn:hover {
     background-color: var(--primary-hover);
+    transform: translateY(-1.5px);
+    box-shadow: 0 6px 14px rgba(37, 99, 235, 0.2);
+}
+
+.show-ans-btn:active {
+    transform: scale(0.98);
+    box-shadow: none;
 }
 
 .show-ans-btn.active {
@@ -737,12 +777,21 @@ body {
     align-items: center;
     gap: 6px;
     min-height: 40px;
-    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.icon-toggle-btn i {
+    transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .icon-toggle-btn:hover {
     color: var(--text-main);
     border-color: var(--primary-glow);
+    transform: translateY(-1.5px);
+}
+
+.icon-toggle-btn:hover i {
+    transform: scale(1.12);
 }
 
 .icon-toggle-btn.is-solved {
@@ -1060,10 +1109,74 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: border-color 0.16s ease, transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.theme-switch i {
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .theme-switch:hover {
     border-color: var(--primary-glow);
+    transform: translateY(-2px) scale(1.04);
+}
+
+.theme-switch:hover i {
+    transform: rotate(-16deg);
+}
+
+/* --- زر الصعود إلى أعلى الصفحة --- */
+.scroll-top-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 48px;
+    height: 48px;
+    background: var(--primary-glow);
+    color: #ffffff;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    cursor: pointer;
+    z-index: 200;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    opacity: 0;
+    transform: translateY(12px) scale(0.92);
+    pointer-events: none;
+    transition: opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1), transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.scroll-top-btn i {
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scroll-top-btn.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+.scroll-top-btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.34);
+}
+
+.scroll-top-btn:hover i {
+    transform: translateY(-2px);
+}
+
+.scroll-top-btn:active {
+    transform: scale(0.95);
+}
+
+.scroll-top-btn:focus-visible,
+.theme-switch:focus-visible {
+    outline: 2px solid var(--primary-glow);
+    outline-offset: 3px;
 }
 
 .main-footer {

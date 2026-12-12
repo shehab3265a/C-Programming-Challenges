@@ -1352,10 +1352,39 @@ function initAmbientCodeCanvas() {
     requestAnimationFrame(draw);
 }
 
+function initScrollToTopButton() {
+    if (document.getElementById('scroll-top-btn')) return;
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'scroll-top-btn';
+    btn.className = 'scroll-top-btn';
+    btn.title = 'العودة إلى الأعلى';
+    btn.setAttribute('aria-label', 'العودة إلى أعلى الصفحة');
+    btn.innerHTML = '<i class="fas fa-arrow-up" aria-hidden="true"></i>';
+    document.body.appendChild(btn);
+
+    const toggleVisibility = () => {
+        btn.classList.toggle('is-visible', window.scrollY > 240);
+    };
+
+    window.addEventListener('scroll', toggleVisibility, { passive: true });
+    toggleVisibility();
+
+    btn.addEventListener('click', () => {
+        const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({
+            top: 0,
+            behavior: reduced ? 'auto' : 'smooth'
+        });
+    });
+}
+
 window.addEventListener('DOMContentLoaded', () => {
     applySavedTheme();
     initHeroCodeTyping();
     initAmbientCodeCanvas();
+    initScrollToTopButton();
     if (document.getElementById('challenges-feed')) {
         bindExplorerEvents();
         loadAllChallenges({ force: false });
