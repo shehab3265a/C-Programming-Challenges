@@ -115,6 +115,30 @@
         fromClientCache: false
       };
     } catch (err) {
+      try {
+        const staticRes = await fetch('./data/curated-feed.json', { headers: { Accept: 'application/json' } });
+        if (staticRes.ok) {
+          const staticData = await staticRes.json();
+          if (Array.isArray(staticData.items)) {
+            const payload = {
+              items: staticData.items,
+              sourcesStatus: staticData.sourcesStatus || {},
+              lastUpdated: staticData.lastUpdated || new Date().toISOString(),
+              expiresAt: Date.now() + FEED_TTL_MS
+            };
+            writeJsonStorage(FEED_CACHE_KEY, payload);
+            return {
+              items: payload.items,
+              sourcesStatus: payload.sourcesStatus,
+              lastUpdated: payload.lastUpdated,
+              fromClientCache: false
+            };
+          }
+        }
+      } catch {
+        // Ignore missing static fallback
+      }
+
       if (cached && Array.isArray(cached.items)) {
         return {
           items: cached.items,

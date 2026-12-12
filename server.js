@@ -15,7 +15,7 @@ const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 
 app.use((req, res, next) => {
-  const blockedPrefixes = ['/server.js', '/package.json', '/package-lock.json', '/src/', '/scripts/', '/.github/'];
+  const blockedPrefixes = ['/server.js', '/package.json', '/package-lock.json', '/vercel.json', '/api/index.js', '/src/', '/scripts/', '/.github/'];
   if (blockedPrefixes.some((p) => req.path === p || req.path.startsWith(p))) {
     return res.status(404).send('Not found');
   }
@@ -109,6 +109,10 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(`Server running at http://0.0.0.0:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Server running at http://0.0.0.0:${PORT}`);
+  });
+}
+
+export default app;
