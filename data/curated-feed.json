@@ -12,7 +12,7 @@
       ],
       "category": "basics",
       "title": "282A: Bit++",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 397,331 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 397,452 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -20,8 +20,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/282/A",
       "solution": null,
-      "solvedCount": 397331,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 397452,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-158-A",
@@ -35,7 +35,7 @@
       ],
       "category": "basics",
       "title": "158A: Next Round",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 354,458 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 354,568 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -44,8 +44,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/158/A",
       "solution": null,
-      "solvedCount": 354458,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 354568,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-263-A",
@@ -59,7 +59,7 @@
       ],
       "category": "arrays",
       "title": "263A: Beautiful Matrix",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 349,087 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 349,192 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -67,8 +67,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/263/A",
       "solution": null,
-      "solvedCount": 349087,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 349192,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-112-A",
@@ -82,7 +82,7 @@
       ],
       "category": "strings",
       "title": "112A: Petya and Strings",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 313,631 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 313,704 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -91,8 +91,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/112/A",
       "solution": null,
-      "solvedCount": 313631,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 313704,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-236-A",
@@ -106,7 +106,7 @@
       ],
       "category": "strings",
       "title": "236A: Boy or Girl",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 309,328 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 309,429 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -116,8 +116,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/236/A",
       "solution": null,
-      "solvedCount": 309328,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 309429,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-339-A",
@@ -131,7 +131,7 @@
       ],
       "category": "strings",
       "title": "339A: Helpful Maths",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 302,201 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 302,274 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -142,8 +142,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/339/A",
       "solution": null,
-      "solvedCount": 302201,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 302274,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-281-A",
@@ -157,7 +157,7 @@
       ],
       "category": "strings",
       "title": "281A: Word Capitalization",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 295,327 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 295,381 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -166,8 +166,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/281/A",
       "solution": null,
-      "solvedCount": 295327,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 295381,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-791-A",
@@ -181,7 +181,7 @@
       ],
       "category": "basics",
       "title": "791A: Bear and Big Brother",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 283,856 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 283,950 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -189,8 +189,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/791/A",
       "solution": null,
-      "solvedCount": 283856,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 283950,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-266-A",
@@ -204,7 +204,7 @@
       ],
       "category": "basics",
       "title": "266A: Stones on the Table",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 267,446 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 267,526 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -212,8 +212,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/266/A",
       "solution": null,
-      "solvedCount": 267446,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 267526,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-546-A",
@@ -227,7 +227,7 @@
       ],
       "category": "loops",
       "title": "546A: Soldier and Bananas",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 259,814 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 259,910 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -237,8 +237,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/546/A",
       "solution": null,
-      "solvedCount": 259814,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 259910,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-59-A",
@@ -252,7 +252,7 @@
       ],
       "category": "strings",
       "title": "59A: Word",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 249,311 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 800، تم حلها بواسطة 249,369 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 800",
       "tags": [
@@ -261,8 +261,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/59/A",
       "solution": null,
-      "solvedCount": 249311,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 249369,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-118-A",
@@ -276,7 +276,7 @@
       ],
       "category": "strings",
       "title": "118A: String Task",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1000، تم حلها بواسطة 247,571 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1000، تم حلها بواسطة 247,631 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "easy",
       "difficultyLabel": "Rating 1000",
       "tags": [
@@ -285,8 +285,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/118/A",
       "solution": null,
-      "solvedCount": 247571,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 247631,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-4-C",
@@ -300,7 +300,7 @@
       ],
       "category": "pointers",
       "title": "4C: Registration System",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1300، تم حلها بواسطة 120,877 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1300، تم حلها بواسطة 120,907 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1300",
       "tags": [
@@ -310,8 +310,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/4/C",
       "solution": null,
-      "solvedCount": 120877,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 120907,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-158-B",
@@ -325,7 +325,7 @@
       ],
       "category": "algorithms",
       "title": "158B: Taxi",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 111,835 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 111,864 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1100",
       "tags": [
@@ -335,8 +335,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/158/B",
       "solution": null,
-      "solvedCount": 111835,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 111864,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-230-B",
@@ -350,7 +350,7 @@
       ],
       "category": "algorithms",
       "title": "230B: T-primes",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1300، تم حلها بواسطة 105,348 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1300، تم حلها بواسطة 105,389 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1300",
       "tags": [
@@ -361,8 +361,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/230/B",
       "solution": null,
-      "solvedCount": 105348,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 105389,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-706-B",
@@ -376,7 +376,7 @@
       ],
       "category": "algorithms",
       "title": "706B: Interesting drink",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 97,290 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 97,340 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1100",
       "tags": [
@@ -386,8 +386,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/706/B",
       "solution": null,
-      "solvedCount": 97290,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 97340,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-492-B",
@@ -401,7 +401,7 @@
       ],
       "category": "algorithms",
       "title": "492B: Vanya and Lanterns",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 96,882 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 96,913 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1200",
       "tags": [
@@ -412,8 +412,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/492/B",
       "solution": null,
-      "solvedCount": 96882,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 96913,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-279-B",
@@ -427,7 +427,7 @@
       ],
       "category": "pointers",
       "title": "279B: Books",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1400، تم حلها بواسطة 84,669 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1400، تم حلها بواسطة 84,707 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1400",
       "tags": [
@@ -438,8 +438,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/279/B",
       "solution": null,
-      "solvedCount": 84669,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 84707,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-466-A",
@@ -453,7 +453,7 @@
       ],
       "category": "basics",
       "title": "466A: Cheap Travel",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 81,898 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 81,919 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1200",
       "tags": [
@@ -461,8 +461,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/466/A",
       "solution": null,
-      "solvedCount": 81898,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 81919,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-514-A",
@@ -476,7 +476,7 @@
       ],
       "category": "algorithms",
       "title": "514A: Chewbaсca and Number",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 77,237 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 77,258 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1200",
       "tags": [
@@ -485,8 +485,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/514/A",
       "solution": null,
-      "solvedCount": 77237,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 77258,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-474-B",
@@ -500,7 +500,7 @@
       ],
       "category": "algorithms",
       "title": "474B: Worms",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 71,476 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 71,519 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1200",
       "tags": [
@@ -509,8 +509,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/474/B",
       "solution": null,
-      "solvedCount": 71476,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 71519,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-520-B",
@@ -524,7 +524,7 @@
       ],
       "category": "algorithms",
       "title": "520B: Two Buttons",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1400، تم حلها بواسطة 68,849 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1400، تم حلها بواسطة 68,868 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1400",
       "tags": [
@@ -535,8 +535,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/520/B",
       "solution": null,
-      "solvedCount": 68849,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 68868,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-433-B",
@@ -550,7 +550,7 @@
       ],
       "category": "algorithms",
       "title": "433B: Kuriyama Mirai's Stones",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 61,718 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1200، تم حلها بواسطة 61,748 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1200",
       "tags": [
@@ -560,8 +560,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/433/B",
       "solution": null,
-      "solvedCount": 61718,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 61748,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-313-B",
@@ -575,7 +575,7 @@
       ],
       "category": "algorithms",
       "title": "313B: Ilya and Queries",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 60,674 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1100، تم حلها بواسطة 60,690 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "medium",
       "difficultyLabel": "Rating 1100",
       "tags": [
@@ -584,8 +584,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/313/B",
       "solution": null,
-      "solvedCount": 60674,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 60690,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-550-A",
@@ -599,7 +599,7 @@
       ],
       "category": "strings",
       "title": "550A: Two Substrings",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 45,891 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 45,900 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1500",
       "tags": [
@@ -610,8 +610,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/550/A",
       "solution": null,
-      "solvedCount": 45891,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 45900,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-276-C",
@@ -625,7 +625,7 @@
       ],
       "category": "pointers",
       "title": "276C: Little Girl and Maximum Sum",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 45,849 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 45,867 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1500",
       "tags": [
@@ -636,8 +636,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/276/C",
       "solution": null,
-      "solvedCount": 45849,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 45867,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-2-A",
@@ -651,7 +651,7 @@
       ],
       "category": "basics",
       "title": "2A: Winner",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 33,230 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 33,234 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1500",
       "tags": [
@@ -660,8 +660,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/2/A",
       "solution": null,
-      "solvedCount": 33230,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 33234,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-431-C",
@@ -675,7 +675,7 @@
       ],
       "category": "pointers",
       "title": "431C: k-Tree",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1600، تم حلها بواسطة 31,679 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1600، تم حلها بواسطة 31,686 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1600",
       "tags": [
@@ -685,8 +685,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/431/C",
       "solution": null,
-      "solvedCount": 31679,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 31686,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-1-B",
@@ -700,7 +700,7 @@
       ],
       "category": "basics",
       "title": "1B: Spreadsheet",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1600، تم حلها بواسطة 27,922 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1600، تم حلها بواسطة 27,923 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1600",
       "tags": [
@@ -709,8 +709,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1/B",
       "solution": null,
-      "solvedCount": 27922,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 27923,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-702-C",
@@ -724,7 +724,7 @@
       ],
       "category": "pointers",
       "title": "702C: Cellular Network",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 26,139 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 26,148 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1500",
       "tags": [
@@ -734,8 +734,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/702/C",
       "solution": null,
-      "solvedCount": 26139,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 26148,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-165-B",
@@ -749,7 +749,7 @@
       ],
       "category": "algorithms",
       "title": "165B: Burning Midnight Oil",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 25,856 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 25,861 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1500",
       "tags": [
@@ -758,8 +758,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/165/B",
       "solution": null,
-      "solvedCount": 25856,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 25861,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cf-1352-E",
@@ -773,7 +773,7 @@
       ],
       "category": "pointers",
       "title": "1352E: Special Elements",
-      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 25,193 مبرمج. صالحة للحل بلغات C و C# و Java.",
+      "description": "مسألة برمجية من Codeforces بتصنيف صعوبة 1500، تم حلها بواسطة 25,195 مبرمج. صالحة للحل بلغات C و C# و Java.",
       "difficulty": "hard",
       "difficultyLabel": "Rating 1500",
       "tags": [
@@ -783,8 +783,8 @@
       ],
       "url": "https://codeforces.com/problemset/problem/1352/E",
       "solution": null,
-      "solvedCount": 25193,
-      "updatedAt": "2026-12-24T13:29:42.642Z"
+      "solvedCount": 25195,
+      "updatedAt": "2026-12-25T13:20:08.601Z"
     },
     {
       "id": "cw-multiply",
@@ -809,8 +809,8 @@
       ],
       "url": "https://www.codewars.com/kata/50654ddff44f800200000004",
       "solution": null,
-      "solvedCount": 5575312,
-      "updatedAt": "2026-12-24T13:29:42.517Z"
+      "solvedCount": 5575323,
+      "updatedAt": "2026-12-25T13:20:08.523Z"
     },
     {
       "id": "cw-even-or-odd",
@@ -835,8 +835,8 @@
       ],
       "url": "https://www.codewars.com/kata/53da3dbb4a5168369a0000fe",
       "solution": null,
-      "solvedCount": 625475,
-      "updatedAt": "2026-12-24T13:29:43.115Z"
+      "solvedCount": 625507,
+      "updatedAt": "2026-12-25T13:20:08.405Z"
     },
     {
       "id": "cw-sum-of-positive",
@@ -861,8 +861,8 @@
       ],
       "url": "https://www.codewars.com/kata/5715eaedb436cf5606000381",
       "solution": null,
-      "solvedCount": 369331,
-      "updatedAt": "2026-12-24T13:29:42.673Z"
+      "solvedCount": 369352,
+      "updatedAt": "2026-12-25T13:20:08.177Z"
     },
     {
       "id": "cw-reversed-strings",
@@ -887,8 +887,8 @@
       ],
       "url": "https://www.codewars.com/kata/5168bb5dfe9a00b126000018",
       "solution": null,
-      "solvedCount": 427498,
-      "updatedAt": "2026-12-24T13:29:42.696Z"
+      "solvedCount": 427530,
+      "updatedAt": "2026-12-25T13:20:08.919Z"
     },
     {
       "id": "cw-convert-a-number-to-a-string",
@@ -913,8 +913,8 @@
       ],
       "url": "https://www.codewars.com/kata/5265326f5fda8eb1160004c8",
       "solution": null,
-      "solvedCount": 444755,
-      "updatedAt": "2026-12-24T13:29:42.745Z"
+      "solvedCount": 444780,
+      "updatedAt": "2026-12-25T13:20:08.525Z"
     },
     {
       "id": "cw-find-the-smallest-integer-in-the-array",
@@ -939,8 +939,8 @@
       ],
       "url": "https://www.codewars.com/kata/55a2d7ebe362935a210000b2",
       "solution": null,
-      "solvedCount": 330722,
-      "updatedAt": "2026-12-24T13:29:42.673Z"
+      "solvedCount": 330748,
+      "updatedAt": "2026-12-25T13:20:08.281Z"
     },
     {
       "id": "cw-counting-sheep-dot-dot-dot",
@@ -965,8 +965,8 @@
       ],
       "url": "https://www.codewars.com/kata/54edbc7200b811e956000556",
       "solution": null,
-      "solvedCount": 316151,
-      "updatedAt": "2026-12-24T13:29:42.980Z"
+      "solvedCount": 316169,
+      "updatedAt": "2026-12-25T13:20:08.395Z"
     },
     {
       "id": "cw-abbreviate-a-two-word-name",
@@ -991,8 +991,8 @@
       ],
       "url": "https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3",
       "solution": null,
-      "solvedCount": 213085,
-      "updatedAt": "2026-12-24T13:29:42.711Z"
+      "solvedCount": 213095,
+      "updatedAt": "2026-12-25T13:20:08.210Z"
     },
     {
       "id": "cw-vowel-count",
@@ -1017,8 +1017,8 @@
       ],
       "url": "https://www.codewars.com/kata/54ff3102c1bad923760001f3",
       "solution": null,
-      "solvedCount": 478913,
-      "updatedAt": "2026-12-24T13:29:42.829Z"
+      "solvedCount": 478944,
+      "updatedAt": "2026-12-25T13:20:08.798Z"
     },
     {
       "id": "cw-disemvowel-trolls",
@@ -1043,8 +1043,8 @@
       ],
       "url": "https://www.codewars.com/kata/52fba66badcd10859f00097e",
       "solution": null,
-      "solvedCount": 415736,
-      "updatedAt": "2026-12-24T13:29:43.106Z"
+      "solvedCount": 415750,
+      "updatedAt": "2026-12-25T13:20:09.005Z"
     },
     {
       "id": "cw-square-every-digit",
@@ -1069,8 +1069,8 @@
       ],
       "url": "https://www.codewars.com/kata/546e2562b03326a88e000020",
       "solution": null,
-      "solvedCount": 364364,
-      "updatedAt": "2026-12-24T13:29:42.937Z"
+      "solvedCount": 364383,
+      "updatedAt": "2026-12-25T13:20:08.754Z"
     },
     {
       "id": "cw-highest-and-lowest",
@@ -1095,8 +1095,8 @@
       ],
       "url": "https://www.codewars.com/kata/554b4ac871d6813a03000035",
       "solution": null,
-      "solvedCount": 345297,
-      "updatedAt": "2026-12-24T13:29:42.575Z"
+      "solvedCount": 345310,
+      "updatedAt": "2026-12-25T13:20:08.574Z"
     },
     {
       "id": "cw-descending-order",
@@ -1121,8 +1121,8 @@
       ],
       "url": "https://www.codewars.com/kata/5467e4d82edf8bbf40000155",
       "solution": null,
-      "solvedCount": 326614,
-      "updatedAt": "2026-12-24T13:29:43.216Z"
+      "solvedCount": 326623,
+      "updatedAt": "2026-12-25T13:20:08.654Z"
     },
     {
       "id": "cw-youre-a-square",
@@ -1147,8 +1147,8 @@
       ],
       "url": "https://www.codewars.com/kata/54c27a33fb7da0db0100040e",
       "solution": null,
-      "solvedCount": 316437,
-      "updatedAt": "2026-12-24T13:29:43.124Z"
+      "solvedCount": 316445,
+      "updatedAt": "2026-12-25T13:20:08.941Z"
     },
     {
       "id": "cw-isograms",
@@ -1173,8 +1173,8 @@
       ],
       "url": "https://www.codewars.com/kata/54ba84be607a92aa900000f1",
       "solution": null,
-      "solvedCount": 295166,
-      "updatedAt": "2026-12-24T13:29:43.109Z"
+      "solvedCount": 295180,
+      "updatedAt": "2026-12-25T13:20:08.366Z"
     },
     {
       "id": "cw-exes-and-ohs",
@@ -1199,8 +1199,8 @@
       ],
       "url": "https://www.codewars.com/kata/55908aad6620c066bc00002a",
       "solution": null,
-      "solvedCount": 292170,
-      "updatedAt": "2026-12-24T13:29:43.089Z"
+      "solvedCount": 292185,
+      "updatedAt": "2026-12-25T13:20:08.723Z"
     },
     {
       "id": "cw-credit-card-mask",
@@ -1225,8 +1225,8 @@
       ],
       "url": "https://www.codewars.com/kata/5412509bd436bd33920011bc",
       "solution": null,
-      "solvedCount": 215731,
-      "updatedAt": "2026-12-24T13:29:43.006Z"
+      "solvedCount": 215744,
+      "updatedAt": "2026-12-25T13:20:08.418Z"
     },
     {
       "id": "cw-sum-of-two-lowest-positive-integers",
@@ -1251,8 +1251,8 @@
       ],
       "url": "https://www.codewars.com/kata/558fc85d8fd1938afb000014",
       "solution": null,
-      "solvedCount": 263443,
-      "updatedAt": "2026-12-24T13:29:42.673Z"
+      "solvedCount": 263459,
+      "updatedAt": "2026-12-25T13:20:09.337Z"
     },
     {
       "id": "cw-binary-addition",
@@ -1277,8 +1277,8 @@
       ],
       "url": "https://www.codewars.com/kata/551f37452ff852b7bd000139",
       "solution": null,
-      "solvedCount": 209738,
-      "updatedAt": "2026-12-24T13:29:42.475Z"
+      "solvedCount": 209751,
+      "updatedAt": "2026-12-25T13:20:08.522Z"
     },
     {
       "id": "cw-is-a-number-prime",
@@ -1303,8 +1303,8 @@
       ],
       "url": "https://www.codewars.com/kata/5262119038c0985a5b00029f",
       "solution": null,
-      "solvedCount": 125709,
-      "updatedAt": "2026-12-24T13:29:43.261Z"
+      "solvedCount": 125710,
+      "updatedAt": "2026-12-25T13:20:08.753Z"
     },
     {
       "id": "cw-array-dot-diff",
@@ -1329,8 +1329,8 @@
       ],
       "url": "https://www.codewars.com/kata/523f5d21c841566fde000009",
       "solution": null,
-      "solvedCount": 335359,
-      "updatedAt": "2026-12-24T13:29:42.937Z"
+      "solvedCount": 335372,
+      "updatedAt": "2026-12-25T13:20:09.050Z"
     },
     {
       "id": "cw-stop-gninnips-my-sdrow",
@@ -1355,8 +1355,8 @@
       ],
       "url": "https://www.codewars.com/kata/5264d2b162488dc400000001",
       "solution": null,
-      "solvedCount": 323485,
-      "updatedAt": "2026-12-24T13:29:43.014Z"
+      "solvedCount": 323505,
+      "updatedAt": "2026-12-25T13:20:09.340Z"
     },
     {
       "id": "cw-playing-with-cubes-i",
@@ -1381,7 +1381,7 @@
       "url": "https://www.codewars.com/kata/55c0a79e20be94c91400014b",
       "solution": null,
       "solvedCount": 9692,
-      "updatedAt": "2026-12-24T13:29:42.697Z"
+      "updatedAt": "2026-12-25T13:20:08.202Z"
     },
     {
       "id": "cw-classic-hello-world",
@@ -1406,7 +1406,7 @@
       "url": "https://www.codewars.com/kata/57036f007fd72e3b77000023",
       "solution": null,
       "solvedCount": 20982,
-      "updatedAt": "2026-12-24T13:29:42.925Z"
+      "updatedAt": "2026-12-25T13:20:08.581Z"
     },
     {
       "id": "gfg-c-878842",
@@ -1429,7 +1429,7 @@
       "url": "https://www.geeksforgeeks.org/problems/the-if-statement--113256/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-878746",
@@ -1452,7 +1452,7 @@
       "url": "https://www.geeksforgeeks.org/problems/last-digit-of-a-number--145429/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-712055",
@@ -1475,7 +1475,7 @@
       "url": "https://www.geeksforgeeks.org/problems/print-gfg-n-times/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-878743",
@@ -1498,7 +1498,7 @@
       "url": "https://www.geeksforgeeks.org/problems/bitwise-operators-1597314674--135255/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-700766",
@@ -1521,7 +1521,7 @@
       "url": "https://www.geeksforgeeks.org/problems/the-new-line/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-878871",
@@ -1544,7 +1544,7 @@
       "url": "https://www.geeksforgeeks.org/problems/even-odd-game--153136/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-878741",
@@ -1567,7 +1567,7 @@
       "url": "https://www.geeksforgeeks.org/problems/logical-operators-1605596247--132814/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-878742",
@@ -1590,7 +1590,7 @@
       "url": "https://www.geeksforgeeks.org/problems/evaluate-formulae--133849/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-700790",
@@ -1613,7 +1613,7 @@
       "url": "https://www.geeksforgeeks.org/problems/learning-macros/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-706180",
@@ -1636,7 +1636,7 @@
       "url": "https://www.geeksforgeeks.org/problems/global-variable--141631/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-703794",
@@ -1659,7 +1659,7 @@
       "url": "https://www.geeksforgeeks.org/problems/java-loops-set-11726/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-706212",
@@ -1682,7 +1682,7 @@
       "url": "https://www.geeksforgeeks.org/problems/scientific-format--141631/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-878016",
@@ -1694,7 +1694,7 @@
       ],
       "category": "loops",
       "title": "Do While Loop (C)",
-      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 58.59%، عدد المحاولات —).",
+      "description": "تحدي برمجي عملي من منصة GeeksforGeeks بلغة C (نسبة الدقة 58.56%، عدد المحاولات —).",
       "difficulty": "easy",
       "difficultyLabel": "Basic",
       "tags": [
@@ -1705,7 +1705,7 @@
       "url": "https://www.geeksforgeeks.org/problems/do-while-loop/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-c-706047",
@@ -1728,7 +1728,7 @@
       "url": "https://www.geeksforgeeks.org/problems/implement-union--141631/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-700765",
@@ -1751,7 +1751,7 @@
       "url": "https://www.geeksforgeeks.org/problems/start-coding-1/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-704010",
@@ -1774,7 +1774,7 @@
       "url": "https://www.geeksforgeeks.org/problems/the-fizzbuzz-program/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-880511",
@@ -1797,7 +1797,7 @@
       "url": "https://www.geeksforgeeks.org/problems/taking-input/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-704474",
@@ -1820,7 +1820,7 @@
       "url": "https://www.geeksforgeeks.org/problems/while-loop/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-703776",
@@ -1843,7 +1843,7 @@
       "url": "https://www.geeksforgeeks.org/problems/decision-making/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-700796",
@@ -1866,7 +1866,7 @@
       "url": "https://www.geeksforgeeks.org/problems/learn-to-comment/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-705361",
@@ -1889,7 +1889,7 @@
       "url": "https://www.geeksforgeeks.org/problems/right-angle-triangle-1605685807/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-878842",
@@ -1912,7 +1912,7 @@
       "url": "https://www.geeksforgeeks.org/problems/the-if-statement--113256/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-704102",
@@ -1935,7 +1935,7 @@
       "url": "https://www.geeksforgeeks.org/problems/swap-the-numbers/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-704125",
@@ -1958,7 +1958,7 @@
       "url": "https://www.geeksforgeeks.org/problems/arithmetic-operators/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-705513",
@@ -1981,7 +1981,7 @@
       "url": "https://www.geeksforgeeks.org/problems/switch-statement/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-878746",
@@ -2004,7 +2004,7 @@
       "url": "https://www.geeksforgeeks.org/problems/last-digit-of-a-number--145429/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-712055",
@@ -2027,7 +2027,7 @@
       "url": "https://www.geeksforgeeks.org/problems/print-gfg-n-times/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-java-704101",
@@ -2050,7 +2050,7 @@
       "url": "https://www.geeksforgeeks.org/problems/print-with-separator/1",
       "solution": null,
       "solvedCount": 0,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-print-your-own-name",
@@ -2072,7 +2072,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-print-your-own-name/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-add-two-integers",
@@ -2094,7 +2094,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-add-two-integers/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-check-whether-a-number-is-prime-or-not",
@@ -2116,7 +2116,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-check-whether-a-number-is-prime-or-not/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-multiply-two-floating-point-numbers",
@@ -2138,7 +2138,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-multiply-two-floating-point-numbers/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-swap-two-numbers",
@@ -2160,7 +2160,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-swap-two-numbers/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-convert-fahrenheit-to-celsius",
@@ -2182,7 +2182,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-convert-fahrenheit-to-celsius/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-find-the-size-of-int-float-double-and-char",
@@ -2204,7 +2204,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-find-the-size-of-int-float-double-and-char/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-add-two-complex-numbers",
@@ -2226,7 +2226,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-add-two-complex-numbers/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-print-prime-numbers-from-1-to-n",
@@ -2248,7 +2248,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-print-prime-numbers-from-1-to-n/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-for-simple-interest",
@@ -2270,7 +2270,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-for-simple-interest/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-for-compound-interest",
@@ -2292,7 +2292,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-for-compound-interest/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     },
     {
       "id": "gfg-ex-c-program-to-find-area-and-perimeter-of-rectangle",
@@ -2314,7 +2314,7 @@
       ],
       "url": "https://www.geeksforgeeks.org/c/c-program-to-find-area-and-perimeter-of-rectangle/",
       "solution": null,
-      "updatedAt": "2026-12-24T13:29:42.226Z"
+      "updatedAt": "2026-12-25T13:20:07.812Z"
     }
   ],
   "sourcesStatus": {
@@ -2334,5 +2334,5 @@
       "mode": "live"
     }
   },
-  "lastUpdated": "2026-12-24T13:29:43.262Z"
+  "lastUpdated": "2026-12-25T13:20:09.340Z"
 }
